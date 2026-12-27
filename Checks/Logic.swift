@@ -13,7 +13,7 @@ import PDFKit
     static let tmp: URL = { let u = FileManager.default.temporaryDirectory.appending(path: "opennotch-logic-\(getpid())"); try? FileManager.default.createDirectory(at: u, withIntermediateDirectories: true); return u }()
 
     static func run() -> Bool {
-        let all: [(String, () -> Void)] = [("calculator", calculator), ("planner", planner), ("settings", settings), ("modes", modes), ("reopening", reopening), ("picker", picker), ("pace", pace), ("notices", notices), ("snapping", snapping), ("alerts", alerts), ("lock", lock), ("sizes", sizes), ("notes", notes), ("clipboard", clipboard), ("players", players), ("spotify", spotify), ("downloads", downloads), ("converter", converter), ("languages", languages)]
+        let all: [(String, () -> Void)] = [("calculator", calculator), ("planner", planner), ("settings", settings), ("modes", modes), ("reopening", reopening), ("picker", picker), ("pace", pace), ("bar", bar), ("notices", notices), ("snapping", snapping), ("alerts", alerts), ("lock", lock), ("sizes", sizes), ("notes", notes), ("clipboard", clipboard), ("players", players), ("spotify", spotify), ("downloads", downloads), ("converter", converter), ("languages", languages)]
         let only = CommandLine.arguments.drop { $0 != "logic" }.dropFirst().filter { !$0.hasPrefix("--") }
         for (n, f) in all where only.isEmpty || only.contains(n) { let g = good, b = bad.count; f(); print("\(n): \(good - g) passed, \(bad.count - b) failed") }
         try? FileManager.default.removeItem(at: tmp); print("TOTAL \(good) passed, \(bad.count) failed"); return bad.isEmpty
@@ -47,7 +47,25 @@ import PDFKit
         let f = tmp.appending(path: "prefs"); try? FileManager.default.createDirectory(at: f, withIntermediateDirectories: true); try? Data("{broken".utf8).write(to: f.appending(path: "Settings.json")); let q = Prefs(folder: f); same(q.c.work, 25, "damaged file starts fresh"); ok(FileManager.default.fileExists(atPath: f.appending(path: "Settings damaged.json").path), "damaged file is kept")
     }
     /// A tiny window from a program called ColorSampler stands in for the real picker, which would cover the screen.
-    static func pace() {
+    static func pace() { paced() }
+    static func bar() {
+        let p = Prefs.shared, m = AppModel.shared, n = m.notch, before = p.c; defer { p.c = before; n.close() }
+        p.c = Config(); same(p.tabs, [.home, .music, .timer, .shelf], "favourites"); same(p.more.count, 13, "the rest"); same(Set(p.tabs + p.more), Set(p.pages), "no page is lost")
+        p.mode.favorites = [.pet, .notes]; same(p.tabs, [.notes, .pet], "in the order of the pages"); p.mode.favorites = []; same(p.tabs.count, 4, "never without buttons")
+        p.mode.allTabs = true; same(p.tabs, p.pages, "one row"); same(p.more, [], "nothing hidden"); p.mode.allTabs = false
+        p.mode.favorites = [.notes, .home]; p.mode.hideNames = true; same(p.tabs, [.home], "hidden pages leave the bar"); ok(!p.more.contains(.notes), "nor in the grid"); p.mode.hideNames = false
+        p.mode.pages = Mode.pages([.home, .music, .pet, .mirror, .stats, .tools]); same(p.more, [], "six pages all stay")
+        for x in Mode.presets { p.pick(x.id); same(Set(p.tabs + p.more), Set(p.pages), "\(x.id) keeps every page"); same(p.tabs.count + p.more.count, p.pages.count, "\(x.id) shows none twice") }
+        p.c = Config(); n.open(.music); n.showAll = true; n.page = .stats; ok(!n.showAll, "choosing closes the grid"); n.showAll = true; n.page = .stats; ok(!n.showAll, "the same page too")
+        n.showAll = true; n.close(); n.open(); ok(!n.showAll, "opens on the page, not the grid")
+        let s = m.screen.frame.size
+        for z in [0.6, 1, 1.8] { for k in 1...17 { p.mode.sizes["tabs"] = z; p.mode.favorites = Array(Page.allCases.prefix(k)); n.showAll = true; let l = NotchLayout.current(m), w = NotchLayout.largest(); ok(l.width * Ink.look.scale <= s.width && l.height * Ink.look.scale <= s.height, "grid \(k) at \(z) leaves the screen"); ok(l.width <= w.width + 1 && l.height <= w.height + 1, "grid \(k) at \(z) is larger than its window") } }
+        n.showAll = false
+        // A file from before there were favourites keeps its pages and gets the ones of its preset.
+        if var o = (try? JSONSerialization.jsonObject(with: Prefs.encode(Config()))) as? [String: Any], var all = o["modes"] as? [[String: Any]] { for i in all.indices { all[i]["favorites"] = nil; all[i]["allTabs"] = nil }; o["modes"] = all
+            same((try? JSONSerialization.data(withJSONObject: o)).flatMap(Prefs.decode), Config(), "old file") } else { ok(false, "old file") }
+    }
+    static func paced() {
         let t = Throttle(0.1); var seen: [Int] = []
         t.run { seen.append(0) }; ok(seen == [0], "the first change is not held back")
         for i in 1...50 { t.run { seen.append(i) }; RunLoop.main.run(until: Date().addingTimeInterval(0.01)) }
@@ -201,7 +219,7 @@ import PDFKit
         let m = AppModel.shared, p = Prefs.shared; Sample.fill(m); let host = NSHostingView(rootView: NotchRoot().inject(m).frame(width: 1300, height: 800)), w = NSWindow(contentRect: .init(x: -20000, y: 0, width: 1300, height: 800), styleMask: .borderless, backing: .buffered, defer: false); w.isReleasedWhenClosed = false; w.contentView = host; w.orderFrontRegardless()
         var marks: [Double] = [], rounds = 0; let end = Date.now.addingTimeInterval(Double(CommandLine.arguments.drop { $0 != "stress" }.dropFirst().first ?? "") ?? 45), usual = p.c
         while Date.now < end {
-            for g in Page.allCases { m.notch.open(g); Pictures.spin(0.03) }; m.notch.close(); Pictures.spin(0.03)
+            for g in Page.allCases { m.notch.open(g); Pictures.spin(0.03); m.notch.showAll = true; Pictures.spin(0.02) }; m.notch.close(); Pictures.spin(0.03)
             for e in Event.allCases { p.preview(e); Pictures.spin(0.008) }; p.mode.look = Look.presets[rounds % Look.presets.count]; p.pick(Mode.presets[rounds % Mode.presets.count].id); m.notch.fileDrag(true); Pictures.spin(0.03); m.notch.fileDrag(false)
             for i in 0..<40 { m.notch.show(.init(event: .claudeDone, icon: "x", tint: .red, title: "\(i)")) }; ok(m.notch.waiting.count <= 12); m.notch.close(); rounds += 1; marks.append(memory())
         }

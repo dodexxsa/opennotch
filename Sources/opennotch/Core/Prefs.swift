@@ -43,6 +43,13 @@ func T(_ key: String, _ args: CVarArg...) -> String {
     func style(_ e: Event) -> EventStyle { mode.style(e) }
     /// The pages on show: chosen in this mode, and belonging to a feature that is on.
     var pages: [Page] { let p = mode.shown.filter { $0.feature.map(c.has) ?? true }; return p.isEmpty ? [.home] : p }
+    /// The pages with a button in the bar, in the person's order.
+    var tabs: [Page] {
+        let all = pages; if mode.allTabs || all.count <= Mode.few { return all }
+        let f = all.filter(mode.favorites.contains); return f.isEmpty ? Array(all.prefix(4)) : f
+    }
+    /// The pages behind "All".
+    var more: [Page] { let t = tabs; return pages.filter { !t.contains($0) } }
 
     private func save() {
         pending?.cancel(); let w = DispatchWorkItem { [weak self] in self?.saveNow() }
@@ -74,6 +81,7 @@ func T(_ key: String, _ args: CVarArg...) -> String {
         if let m = o["modes"] as? [[String: Any]] {
             let fixed = m.compactMap { x -> Mode? in guard var r: Mode = careful(mode, x) else { return nil }
                 let known = Set(r.pages.map(\.page)); r.pages += Page.allCases.filter { !known.contains($0) }.map { .init(page: $0, on: false) } // pages newer than the file
+                if x["favorites"] == nil, let p = Mode.presets.first(where: { $0.preset == r.preset }) { r.favorites = p.favorites } // files from before there were favourites
                 return r }
             o["modes"] = fixed.isEmpty ? nil : fixed.map(dict)
         }

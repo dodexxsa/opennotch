@@ -52,6 +52,9 @@ import SwiftUI
     static func all(_ want: [String]) {
         let m = AppModel.shared, p = Prefs.shared; func on(_ g: String) -> Bool { want.isEmpty || want.contains(g) }
         if on("pages") { for g in Page.allCases { m.notch.open(g); notch("page-\(g.rawValue)") }; m.notch.showLyrics = true; m.notch.open(.music); notch("page-lyrics"); m.notch.showLyrics = false }
+        if on("bar") { p.c = Config(); m.notch.open(.home); notch("bar-home", scale: 2); m.notch.showAll = true; notch("bar-all", scale: 2); m.notch.open(.stats); notch("bar-other", scale: 2); m.notch.showAll = true; notch("bar-all-other", scale: 2)
+            for l in ["Paper", "Black"] { pick(l); notch("bar-all-\(l)", scale: 2) }; pick("Liquid Glass"); p.mode.sizes = ["tabs": 1.8]; notch("bar-all-big"); p.mode.sizes = [:]
+            p.pick("work"); m.notch.open(.home); m.notch.showAll = true; notch("bar-work", scale: 2); p.pick("movie"); m.notch.open(.home); notch("bar-movie", scale: 2); p.pick("everyday"); m.notch.close() }
         if on("looks") { for l in Look.presets { pick(l.preset); m.notch.open(.home); notch("look-\(l.preset)"); m.notch.open(.timer); notch("look-\(l.preset)-timer"); m.notch.close(); notch("look-\(l.preset)-closed") }; pick("Liquid Glass") }
         if on("popups") { for s in MeterStyle.allCases { p.changeAll { $0.style = s; $0.on = true }; for e in [Event.volume, .low, .claudeDone, .meeting] { m.notch.close(); p.preview(e); notch("popup-\(s.rawValue)-\(e.rawValue)") } }; p.changeAll { $0.style = .ticks }; m.notch.close() }
         if on("closed") { m.notch.close(); for s in Slot.allCases where s != .auto { p.mode.slots.right = s; notch("closed-\(s.rawValue)") }; p.mode.slots = .init(); m.notch.hardware = .init(width: 190, height: 33); notch("closed-hardware"); m.notch.open(.home); notch("open-hardware"); m.notch.hardware = .zero; m.notch.close() }

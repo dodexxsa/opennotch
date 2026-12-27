@@ -116,6 +116,10 @@ struct Mode: Codable, Equatable, Identifiable {
     var look = Look(), pages = Mode.pages([.home, .music, .timer, .calendar, .todos, .notes, .shelf, .clipboard, .tools, .downloads, .claude, .launcher, .switches, .convert, .stats, .mirror, .pet])
     var home: [[HomeBlock]] = [[.init(id: "a", kind: .music, size: .large), .init(id: "b", kind: .calendar, size: .medium), .init(id: "c", kind: .weather, size: .small)]]
     var slots = SlotChoice(), popups: [String: EventStyle] = [:], hideNames = false, awake = false, snapping = true, triggers = Triggers()
+    /// Pages that keep a button in the bar; the others are behind "All". `allTabs` gives every page a button.
+    var favorites: [Page] = [.home, .music, .timer, .shelf], allTabs = false
+    /// Up to this many pages simply stay in the bar.
+    static let few = 6
     /// Sizes that differ from 1: "page.music", "tabs", "closed", "drop", "snap".
     var sizes: [String: Double] = [:]
     func size(_ k: String) -> CGFloat { min(1.8, max(0.6, sizes[k] ?? 1)) }
@@ -134,10 +138,10 @@ struct Mode: Codable, Equatable, Identifiable {
         gaming.triggers.apps = ["com.valvesoftware.steam.game"]
         var school = Mode(id: "school", name: "School", icon: "graduationcap.fill", preset: "School")
         school.look = Look.named("Paper"); school.pages = pages([.home, .timer, .notes, .calendar, .todos, .tools, .shelf, .convert, .clipboard])
-        school.home = [[b(.timer, .medium), b(.todos, .medium), b(.calendar, .medium)]]; school.popups = ["song": .init(on: false), "volume": .init(style: .bar), "brightness": .init(style: .bar)]
+        school.favorites = [.home, .timer, .notes, .todos]; school.home = [[b(.timer, .medium), b(.todos, .medium), b(.calendar, .medium)]]; school.popups = ["song": .init(on: false), "volume": .init(style: .bar), "brightness": .init(style: .bar)]
         var work = Mode(id: "work", name: "Work", icon: "briefcase.fill", preset: "Work")
         work.look = Look.named("Midnight"); work.look.font = .standard; work.pages = pages([.home, .calendar, .todos, .claude, .shelf, .timer, .notes, .clipboard, .tools, .convert, .downloads, .switches])
-        work.home = [[b(.calendar, .medium), b(.todos, .medium), b(.claude, .medium), b(.weather, .small)]]; work.popups = ["volume": .init(style: .slim), "brightness": .init(style: .slim)]
+        work.favorites = [.home, .calendar, .todos, .shelf]; work.home = [[b(.calendar, .medium), b(.todos, .medium), b(.claude, .medium), b(.weather, .small)]]; work.popups = ["volume": .init(style: .slim), "brightness": .init(style: .slim)]
         var movie = Mode(id: "movie", name: "Movie", icon: "popcorn.fill", preset: "Movie")
         movie.look = Look.named("Black"); movie.look.closedHeight = 22; movie.look.click = true; movie.pages = pages([.home, .music, .switches, .timer]); movie.slots = .init(left: .time, right: .battery)
         movie.popups = only([.low, .volume, .brightness], .slim); movie.awake = true; movie.snapping = false

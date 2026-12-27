@@ -29,7 +29,9 @@ enum NotchMode: Equatable { case closed, open, hud(HUDKind), drop, snap }
 /// What the notch is showing. Services change it only through the functions below.
 @MainActor final class NotchState: ObservableObject {
     @Published private(set) var mode: NotchMode = .closed
-    @Published var page: Page = .home
+    @Published var page: Page = .home { didSet { if showAll { showAll = false } } }
+    /// The grid with the pages that have no button in the bar.
+    @Published var showAll = false
     @Published var showLyrics = false
     /// The Mac's own camera notch on this screen, or zero.
     @Published var hardware = CGSize.zero
@@ -52,6 +54,7 @@ enum NotchMode: Equatable { case closed, open, hud(HUDKind), drop, snap }
     func open(_ p: Page? = nil, hover: Bool = false) {
         guard !locked else { return }
         if mode != .open { pinned = !hover }
+        if mode != .open, showAll { showAll = false }
         hudTimer?.invalidate(); if let p { page = p } else if !Prefs.shared.pages.contains(page) { page = Prefs.shared.pages[0] }
         set(.open)
     }

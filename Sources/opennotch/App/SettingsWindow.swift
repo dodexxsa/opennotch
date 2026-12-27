@@ -249,7 +249,12 @@ private struct ClosedPane: View {
 struct PagesPicker: View {
     @EnvironmentObject var prefs: Prefs
     var body: some View {
-        List { ForEach($prefs.mode.pages) { $p in HStack { Toggle(isOn: $p.on) { HStack { PageIcon(page: p.page, size: 14).frame(width: 24); Text(T(p.page.label)) } }; Spacer(); if let f = p.page.feature, !prefs.c.has(f) { Text(T("Switched off")).foregroundStyle(.secondary) }; Image(systemName: "line.3.horizontal").foregroundStyle(.tertiary) } }.onMove { prefs.mode.pages.move(fromOffsets: $0, toOffset: $1) } }
+        List { ForEach($prefs.mode.pages) { $p in HStack { Toggle(isOn: $p.on) { HStack { PageIcon(page: p.page, size: 14).frame(width: 24); Text(T(p.page.label)) } }; Spacer(); if let f = p.page.feature, !prefs.c.has(f) { Text(T("Switched off")).foregroundStyle(.secondary) } else if p.on, prefs.pages.count > Mode.few, !prefs.mode.allTabs { star(p.page) }; Image(systemName: "line.3.horizontal").foregroundStyle(.tertiary) } }.onMove { prefs.mode.pages.move(fromOffsets: $0, toOffset: $1) } }
+    }
+    private func star(_ p: Page) -> some View {
+        let on = prefs.tabs.contains(p)
+        return Button { let now = prefs.tabs; prefs.mode.favorites = on ? now.filter { $0 != p } : now + [p] } label: { Image(systemName: on ? "star.fill" : "star").foregroundStyle(on ? AnyShapeStyle(.yellow) : AnyShapeStyle(.secondary)).frame(width: 24, height: 20).contentShape(Rectangle()) }
+            .buttonStyle(.plain).disabled(on && prefs.tabs.count == 1).help(T("Keep in the bar at the top")).accessibilityLabel(T("Keep in the bar at the top")).accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 private struct LayoutPane: View {
@@ -260,8 +265,8 @@ private struct LayoutPane: View {
                 HomeEditor()
                 HStack { if prefs.mode.home.count < 2 { Button(T("Add a second row")) { prefs.mode.home.append([.init(kind: .clock, size: .medium)]) } }; Spacer(); Button(T("Show it")) { AppModel.shared.notch.open(.home) } }
             }
-            Section { PagesPicker().frame(height: CGFloat(prefs.mode.pages.count) * 28 + 16) } header: { Text(T("Pages")) } footer: { Text(T("Drag to change the order.")) }
-            Section { Button(T("Back to the original")) { let p = Mode.presets.first { $0.preset == prefs.mode.preset } ?? Mode(); prefs.mode.pages = p.pages; prefs.mode.home = p.home } }
+            Section { Toggle(T("Show every page in the bar"), isOn: $prefs.mode.allTabs); PagesPicker().frame(height: CGFloat(prefs.mode.pages.count) * 28 + 16) } header: { Text(T("Pages")) } footer: { Text(T("Pages with a star stay in the bar at the top and the rest are behind All. With six pages or fewer, all of them stay in the bar. Drag to change the order.")) }
+            Section { Button(T("Back to the original")) { let p = Mode.presets.first { $0.preset == prefs.mode.preset } ?? Mode(); prefs.mode.pages = p.pages; prefs.mode.home = p.home; prefs.mode.favorites = p.favorites; prefs.mode.allTabs = p.allTabs } }
         }
     }
 }

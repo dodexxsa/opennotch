@@ -4,7 +4,7 @@
 #   ./build.sh release     for Intel and Apple silicon, plus Build/opennotch.dmg
 set -euo pipefail
 cd "$(dirname "$0")"
-VERSION="1.0.1"; APP="Build/opennotch.app"; KIND="${1:-local}"
+VERSION="1.1"; APP="Build/opennotch.app"; KIND="${1:-local}"
 export SWIFTPM_ENABLE_PLUGINS=0
 FLAGS=(-c release -Xswiftc -gnone -Xswiftc -file-prefix-map -Xswiftc "$PWD=.")
 rm -rf "$APP"; mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
@@ -31,7 +31,7 @@ cat <<P
 <key>CFBundleIconFile</key><string>AppIcon</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>$VERSION</string>
-<key>CFBundleVersion</key><string>3</string>
+<key>CFBundleVersion</key><string>4</string>
 <key>CFBundleDevelopmentRegion</key><string>en</string>
 <key>CFBundleLocalizations</key><array><string>en</string><string>ka</string><string>es</string><string>de</string><string>fr</string></array>
 <key>LSMinimumSystemVersion</key><string>26.0</string>

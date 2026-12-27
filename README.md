@@ -56,6 +56,10 @@ The lock screen has its own editor. Choose what shows, then drag, resize and rec
 
 ![Lock screen](docs/lock.png)
 
+Star the pages you use most and they stay in the bar at the top. The rest are behind **All**, or you can show every page in the bar.
+
+![All pages](docs/all-pages.png)
+
 - **Modes** such as Gaming, Work, Movie and Sleep each hold their own look, pages and alerts. They can switch by app, time, Wi-Fi or power.
 - **Closed notch:** choose what you see on the left and right before opening it.
 - **Sizes:** the whole notch, each page, each pop-up and each lock screen piece.
