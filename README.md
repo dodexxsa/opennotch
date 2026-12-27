@@ -37,6 +37,7 @@ If you would rather not trust a download, [build it yourself](#build-it-yourself
 | **Claude Code** | Follow every session, get told each time it finishes, and see your usage limits |
 | **Window snapping** | Drag a window to the notch and drop it on a layout, or use the keyboard |
 | **Alerts** | Volume, brightness, battery, Bluetooth, drives, rain, camera and microphone |
+| **Custom notifications** | Write your own, with an icon or emoji, colour, size, sound and button. They appear at a time, again and again, when an app opens, at a battery level, or from Shortcuts |
 | **More** | Notes with Obsidian, app launcher, quick switches, keep awake, Mac stats, camera mirror, weather |
 | **Notchi** | A small pet that dances to your music and worries about your battery |
 
@@ -52,6 +53,10 @@ Pop-ups come in eight styles, and each kind of alert can have its own.
 
 ![Eight pop-up styles](docs/popups.png)
 
+Make your own notifications under **Settings › Custom notifications**. To show one from the Shortcuts app, copy its link there and use the action **Open URLs**.
+
+![Custom notifications](docs/notifications.png)
+
 The lock screen has its own editor. Choose what shows, then drag, resize and recolour each piece.
 
 ![Lock screen](docs/lock.png)
@@ -63,7 +68,7 @@ Star the pages you use most and they stay in the bar at the top. The rest are be
 - **Modes** such as Gaming, Work, Movie and Sleep each hold their own look, pages and alerts. They can switch by app, time, Wi-Fi or power.
 - **Closed notch:** choose what you see on the left and right before opening it.
 - **Sizes:** the whole notch, each page, each pop-up and each lock screen piece.
-- **Share:** export your settings to one `.opennotch` file. Notes, clipboard, sign-ins and keys are never in it.
+- **Share:** export your settings to one `.opennotch` file. Notes, clipboard, custom notifications, sign-ins and keys are never in it.
 - **Languages:** English, Georgian, Spanish, German and French. The translations have not been checked by native speakers yet, so corrections are welcome in [`Resources`](Resources).
 
 ## The Spotify heart

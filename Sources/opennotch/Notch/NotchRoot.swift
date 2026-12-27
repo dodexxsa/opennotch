@@ -12,7 +12,7 @@ struct NotchLayout: Equatable {
         let s = AppModel.shared.screen.frame.size, k = Ink.look.scale
         return max(0.5, min(Prefs.shared.mode.size(key), (s.width - 60) / k / max(1, base.width), (s.height * 0.86) / k / max(1, base.height)))
     }
-    @MainActor static func popup(_ k: HUDKind) -> CGFloat { min(1.8, max(0.6, Prefs.shared.style(k.event).size)) }
+    @MainActor static func popup(_ k: HUDKind) -> CGFloat { min(1.8, max(0.6, Prefs.shared.style(of: k).size)) }
     /// Content sizes include the flares, which do not grow.
     @MainActor private static func grown(_ s: CGSize, _ k: CGFloat) -> CGSize { .init(width: (s.width - 28) * k + 28, height: s.height * k) }
     /// The largest thing that can open, for the size of the window.

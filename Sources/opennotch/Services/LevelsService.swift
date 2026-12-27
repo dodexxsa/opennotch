@@ -71,7 +71,7 @@ import CoreAudio
         }
     }
     /// The soft tick macOS plays, for people who turned on "Play feedback when volume is changed".
-    private lazy var tick = NSSound(contentsOfFile: "/System/Library/LoginPlugins/BezelServices.loginPlugin/Contents/Resources/volume.aiff", byReference: true)
+    private lazy var tick = Chime.silent ? nil : NSSound(contentsOfFile: "/System/Library/LoginPlugins/BezelServices.loginPlugin/Contents/Resources/volume.aiff", byReference: true)
     private func feedback() { if UserDefaults.standard.integer(forKey: "com.apple.sound.beep.feedback") == 1 { tick?.stop(); tick?.play() } }
 
     // MARK: Following the Mac

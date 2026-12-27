@@ -3,10 +3,10 @@ import UniformTypeIdentifiers
 import ServiceManagement
 import Carbon.HIToolbox
 
-enum SettingsTab: String, CaseIterable, Identifiable { case modes, look, sizes, closed, lock, layout, popups, music, alerts, tools, downloads, snapping, pet, permissions, general
+enum SettingsTab: String, CaseIterable, Identifiable { case modes, look, sizes, closed, lock, layout, popups, notify, music, alerts, tools, downloads, snapping, pet, permissions, general
     var id: String { rawValue }
-    var label: String { switch self { case .modes: "Modes"; case .look: "Look"; case .sizes: "Sizes"; case .lock: "Lock screen"; case .closed: "Closed notch"; case .layout: "Pages and home"; case .popups: "Pop-ups"; case .music: "Music"; case .alerts: "Alerts"; case .tools: "Tools"; case .downloads: "Downloads"; case .snapping: "Window snapping"; case .pet: "Notchi"; case .permissions: "Permissions"; case .general: "General" } }
-    var icon: String { switch self { case .modes: "square.stack.3d.up.fill"; case .look: "paintbrush.fill"; case .sizes: "arrow.up.left.and.arrow.down.right"; case .lock: "lock.fill"; case .closed: "rectangle.topthird.inset.filled"; case .layout: "rectangle.3.group.fill"; case .popups: "bubble.middle.top.fill"; case .music: "music.note"; case .alerts: "bell.fill"; case .tools: "wrench.and.screwdriver.fill"; case .downloads: "arrow.down.circle.fill"; case .snapping: "rectangle.split.2x1.fill"; case .pet: "face.smiling.inverse"; case .permissions: "hand.raised.fill"; case .general: "gearshape.fill" } } }
+    var label: String { switch self { case .modes: "Modes"; case .look: "Look"; case .sizes: "Sizes"; case .lock: "Lock screen"; case .closed: "Closed notch"; case .layout: "Pages and home"; case .popups: "Pop-ups"; case .notify: "Custom notifications"; case .music: "Music"; case .alerts: "Alerts"; case .tools: "Tools"; case .downloads: "Downloads"; case .snapping: "Window snapping"; case .pet: "Notchi"; case .permissions: "Permissions"; case .general: "General" } }
+    var icon: String { switch self { case .modes: "square.stack.3d.up.fill"; case .look: "paintbrush.fill"; case .sizes: "arrow.up.left.and.arrow.down.right"; case .lock: "lock.fill"; case .closed: "rectangle.topthird.inset.filled"; case .layout: "rectangle.3.group.fill"; case .popups: "bubble.middle.top.fill"; case .notify: "bell.badge.fill"; case .music: "music.note"; case .alerts: "bell.fill"; case .tools: "wrench.and.screwdriver.fill"; case .downloads: "arrow.down.circle.fill"; case .snapping: "rectangle.split.2x1.fill"; case .pet: "face.smiling.inverse"; case .permissions: "hand.raised.fill"; case .general: "gearshape.fill" } } }
 
 /// Ordinary windows of an app that has no Dock icon.
 @MainActor final class AppWindow: NSObject, NSWindowDelegate {
@@ -43,7 +43,7 @@ struct SettingsView: View {
 struct SettingsPane: View {
     var tab: SettingsTab
     var body: some View {
-        Group { switch tab { case .modes: ModesPane(); case .look: LookPane(); case .sizes: SizesPane(); case .lock: LockPane(); case .closed: ClosedPane(); case .layout: LayoutPane(); case .popups: PopupsPane(); case .music: MusicPane(); case .alerts: AlertsPane(); case .tools: ToolsPane(); case .downloads: DownloadsPane(); case .snapping: SnapPane(); case .pet: PetPane(); case .permissions: Form { PermissionList() }; case .general: GeneralPane() } }
+        Group { switch tab { case .modes: ModesPane(); case .look: LookPane(); case .sizes: SizesPane(); case .lock: LockPane(); case .closed: ClosedPane(); case .layout: LayoutPane(); case .popups: PopupsPane(); case .notify: NotifyPane(); case .music: MusicPane(); case .alerts: AlertsPane(); case .tools: ToolsPane(); case .downloads: DownloadsPane(); case .snapping: SnapPane(); case .pet: PetPane(); case .permissions: Form { PermissionList() }; case .general: GeneralPane() } }
             .formStyle(.grouped)
     }
 }
@@ -319,7 +319,7 @@ struct StyleRow: View {
 }
 extension Prefs {
     func change(_ e: Event, _ f: (inout EventStyle) -> Void) { var s = mode.style(e); f(&s); mode.popups[e.rawValue] = s }
-    func changeAll(_ f: (inout EventStyle) -> Void) { var m = mode; for e in Event.allCases { var s = m.style(e); f(&s); m.popups[e.rawValue] = s }; mode = m }
+    func changeAll(_ f: (inout EventStyle) -> Void) { var m = mode; for e in Event.styled { var s = m.style(e); f(&s); m.popups[e.rawValue] = s }; mode = m }
     func preview(_ e: Event) { let n = AppModel.shared.notch; n.close(); n.showHUD(e == .volume ? .volume : e == .brightness ? .brightness : .notice(e.sample), preview: true) }
 }
 private struct PopupsPane: View {
@@ -331,7 +331,7 @@ private struct PopupsPane: View {
             Section(T("One style for all of them")) { StyleRow(chosen: nil) { st in prefs.changeAll { $0.style = st }; prefs.preview(.volume) }
                 HStack { Button(T("All on")) { prefs.changeAll { $0.on = true } }; Button(T("All off")) { prefs.changeAll { $0.on = false } } } }
             Section(T("Or one by one")) {
-                Picker(T("Pop-up"), selection: $event) { ForEach(Event.allCases) { e in Label(T(e.label), systemImage: e.icon).tag(e) } }
+                Picker(T("Pop-up"), selection: $event) { ForEach(Event.styled) { e in Label(T(e.label), systemImage: e.icon).tag(e) } }
                 Toggle(T("Show it"), isOn: .init(get: { s.on }, set: { v in prefs.change(event) { $0.on = v } }))
                 StyleRow(event: event, chosen: s.style) { st in prefs.change(event) { $0.style = st }; prefs.preview(event) }
                 Toggle(T("Own colour"), isOn: .init(get: { !s.color.isEmpty }, set: { v in prefs.change(event) { $0.color = v ? prefs.mode.look.accent : "" } }))
@@ -421,7 +421,7 @@ struct ShortcutRow: View {
         monitor = NSEvent.addLocalMonitorForEvents(matching: .keyDown) { e in
             if e.keyCode == 53 { stop(); return nil }
             var m = 0; for (f, c) in [(NSEvent.ModifierFlags.control, controlKey), (.option, optionKey), (.shift, shiftKey), (.command, cmdKey)] where e.modifierFlags.contains(f) { m |= c }
-            guard m & (controlKey | optionKey | cmdKey) != 0 else { NSSound.beep(); return nil }; prefs.c.shortcuts[act.rawValue] = [Int(e.keyCode), m]; stop(); return nil }
+            guard m & (controlKey | optionKey | cmdKey) != 0 else { Chime.beep(); return nil }; prefs.c.shortcuts[act.rawValue] = [Int(e.keyCode), m]; stop(); return nil }
     }
     private func stop() { if let monitor { NSEvent.removeMonitor(monitor) }; monitor = nil }
 }

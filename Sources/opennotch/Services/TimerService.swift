@@ -36,7 +36,7 @@ enum TimerScale {
 
     private let defaults: UserDefaults
     private var end = Date.distantPast, ticker: Timer?, dismiss: Timer?, chime: Timer?, wake: NSObjectProtocol?
-    private let sound = NSSound(named: "Glass")
+    private let sound = Chime.silent ? nil : NSSound(named: "Glass")
     /// Focus sessions take over at the end by returning true.
     var ended: () -> Bool = { false }, cancelled: () -> Void = {}
     func run(minutes: Double) { run(minutes * 60, total: minutes * 60) }

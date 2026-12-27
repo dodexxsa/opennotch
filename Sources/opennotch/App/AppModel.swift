@@ -8,7 +8,7 @@ import SwiftUI
     let power = PowerService(), devices = DevicesService(), clipboard = ClipboardService(), claude = ClaudeService()
     let tools = ScreenTools(), rates = Rates(), notes = Notes(), todos = Todos(), awake = Awake(), stats = Stats(), convert = ConvertQueue()
     let downloads = Downloads(), steam = Steam(), appProgress = AppProgress(), snap = Snapping(), keys = HotKeys()
-    let focus = FocusService(), privacy = PrivacyWatch(), meetings = Meetings(), rain = RainAlert(), pet = PetService(), automation = Automation()
+    let focus = FocusService(), privacy = PrivacyWatch(), meetings = Meetings(), rain = RainAlert(), pet = PetService(), automation = Automation(), customs = Customs()
     lazy var lock = LockScreenController(model: self)
     /// Set by the notch window, which keeps its hover area the same size as the closed notch.
     var layoutChanged: () -> Void = {}, settingsChanged: () -> Void = {}
@@ -25,7 +25,7 @@ import SwiftUI
         keys.run = { [weak self] a in self?.pressed(a) }
         spotify.start(); levels.start(notch: notch); power.start(notch: notch); devices.start(notch: notch); clipboard.start(); claude.start(notch: notch)
         Prefs.shared.onChange.append { [weak self] old in self?.pace.run { self?.settle() }; if old.meetingMinutes != Prefs.shared.c.meetingMinutes { self?.meetings.plan() }; if old.rainMinutes != Prefs.shared.c.rainMinutes { self?.rain.plan() } }
-        settle(); if !Snapshot.asked { automation.start(self) }
+        settle(); if !Snapshot.asked { automation.start(self); customs.start(power, notch: notch) }
     }
     /// Makes every service match the settings. Off means off: no watcher, no timer. Calling it again changes nothing.
     func settle() {

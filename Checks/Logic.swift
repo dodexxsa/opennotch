@@ -13,7 +13,7 @@ import PDFKit
     static let tmp: URL = { let u = FileManager.default.temporaryDirectory.appending(path: "opennotch-logic-\(getpid())"); try? FileManager.default.createDirectory(at: u, withIntermediateDirectories: true); return u }()
 
     static func run() -> Bool {
-        let all: [(String, () -> Void)] = [("calculator", calculator), ("planner", planner), ("settings", settings), ("modes", modes), ("reopening", reopening), ("picker", picker), ("pace", pace), ("bar", bar), ("notices", notices), ("snapping", snapping), ("alerts", alerts), ("lock", lock), ("sizes", sizes), ("notes", notes), ("clipboard", clipboard), ("players", players), ("spotify", spotify), ("downloads", downloads), ("converter", converter), ("languages", languages)]
+        let all: [(String, () -> Void)] = [("calculator", calculator), ("planner", planner), ("settings", settings), ("modes", modes), ("reopening", reopening), ("picker", picker), ("pace", pace), ("bar", bar), ("custom", custom), ("notices", notices), ("snapping", snapping), ("alerts", alerts), ("lock", lock), ("sizes", sizes), ("notes", notes), ("clipboard", clipboard), ("players", players), ("spotify", spotify), ("downloads", downloads), ("converter", converter), ("languages", languages)]
         let only = CommandLine.arguments.drop { $0 != "logic" }.dropFirst().filter { !$0.hasPrefix("--") }
         for (n, f) in all where only.isEmpty || only.contains(n) { let g = good, b = bad.count; f(); print("\(n): \(good - g) passed, \(bad.count - b) failed") }
         try? FileManager.default.removeItem(at: tmp); print("TOTAL \(good) passed, \(bad.count) failed"); return bad.isEmpty
@@ -48,6 +48,40 @@ import PDFKit
     }
     /// A tiny window from a program called ColorSampler stands in for the real picker, which would cover the screen.
     static func pace() { paced() }
+    static func custom() {
+        let cal = Calendar.current, p = Prefs.shared, notch = AppModel.shared.notch, before = p.c; defer { p.c = before; notch.waiting = []; notch.close() }
+        func at(_ d: Int, _ h: Int, _ m: Int = 0, _ s: Int = 0) -> Date { cal.date(from: .init(year: 2027, month: 3, day: d, hour: h, minute: m, second: s))! } // the 10th is a Wednesday
+        var n = Custom(); n.when = .daily; n.time = 9 * 60
+        same(n.next(after: at(10, 8)), at(10, 9), "today"); same(n.next(after: at(10, 9)), at(11, 9), "not twice"); n.days = [2]; same(n.next(after: at(10, 8)), at(15, 9), "next Monday"); same(n.next(after: at(15, 9)), at(22, 9), "a week later"); n.days = []; ok(n.next(after: at(10, 8)) == nil, "no days")
+        n.days = Array(1...7); ok(n.due(seen: at(10, 8), now: at(10, 9)), "due"); ok(!n.due(seen: at(10, 9), now: at(10, 9, 0, 5)), "said already"); ok(!n.due(seen: at(10, 8), now: at(10, 12)), "hours late is dropped"); ok(n.due(seen: at(10, 8), now: at(10, 9, 10)), "a little late still counts")
+        n.when = .every; n.every = 60; n.to = 11 * 60; var seen: [Date] = [], t = at(10, 0); for _ in 0..<4 { t = n.next(after: t)!; seen.append(t) }; same(seen, [at(10, 9), at(10, 10), at(10, 11), at(11, 9)], "every hour from nine to eleven")
+        n.time = 23 * 60; n.to = 60; n.days = [4]; seen = []; t = at(10, 0); for _ in 0..<4 { t = n.next(after: t)!; seen.append(t) }; same(seen, [at(10, 23), at(11, 0), at(11, 1), at(17, 23)], "past midnight"); same(n.next(after: at(11, 0, 30)), at(11, 1), "after midnight")
+        n.time = 0; n.to = 0; n.every = 720; n.days = Array(1...7); same(n.next(after: at(10, 1)), at(10, 12), "all day"); same(n.next(after: at(10, 13)), at(11, 0), "and the next")
+        n.when = .once; n.set = at(9, 0); n.date = at(10, 9); same(n.next(after: at(10, 8)), at(10, 9), "once"); ok(n.due(seen: at(12, 0), now: at(12, 1)), "missed while the Mac was off"); n.set = at(10, 10); ok(!n.due(seen: at(10, 8), now: at(10, 11)), "a past time is not a missed one"); ok(n.next(after: at(10, 8)) == nil, "nor planned")
+        func pw(_ x: Int, _ on: Bool) -> PowerReading { .init(percent: x, plugged: on, charging: on, full: false, minutes: nil) }
+        n.when = .above; n.percent = 80; ok(n.crossed(from: pw(79, true), to: pw(80, true)), "charged"); ok(!n.crossed(from: pw(80, true), to: pw(81, true)), "only once"); ok(!n.crossed(from: pw(79, false), to: pw(80, false)), "not on battery")
+        n.when = .below; n.percent = 30; ok(n.crossed(from: pw(31, false), to: pw(29, false)), "falls"); ok(!n.crossed(from: pw(30, false), to: pw(29, false)), "falls once"); ok(!n.crossed(from: pw(31, true), to: pw(29, true)), "not while plugged in")
+        for (s, w) in [("example.com", "https://example.com"), (" http://a.b/c ", "http://a.b/c")] { same(Custom.web(s)?.absoluteString, w, "address") }; for s in ["", "file:///etc/hosts", "javascript:alert(1)", "opennotch://notify/x", "https://", "ssh://a.b"] { ok(Custom.web(s) == nil, "not a web address: \(s)") }
+        ok(Custom.isEmoji("🎉") && !Custom.isEmoji("bell.fill") && !Custom.isEmoji(""), "emoji"); for i in Custom.icons { ok(NSImage(systemSymbolName: i, accessibilityDescription: nil) != nil, "no symbol \(i)") }; for s in Custom.sounds { ok(NSSound(named: s) != nil, "no sound \(s)") }
+        // Saving, broken files, exports.
+        p.c = Config(); var a = Custom(); a.title = "secret note"; a.date = at(10, 9); a.set = at(9, 9); a.modes = ["work"]; p.c.custom = [a]; same((try? Prefs.encode(p.c)).flatMap(Prefs.decode)?.custom, [a], "saved")
+        let odd = Prefs.decode(Data(#"{"version":1,"custom":[{"id":"x","title":"Tea","every":"often","color":5}]}"#.utf8))?.custom.first; same(odd?.title, "Tea", "a broken value keeps the rest"); same(odd?.every, 60, "and gets the usual one")
+        ok(!String(decoding: p.exported(), as: UTF8.self).contains("secret note"), "never exported"); var other = Config(); other.custom = [Custom()]; p.apply(imported: other); same(p.c.custom, [a], "an import keeps them")
+        // Modes.
+        var hidden = Mode(); hidden.hideNames = true; hidden.id = "h"; a.modes = []; ok(a.wanted(in: Mode()) && !a.wanted(in: hidden), "hidden while presenting"); a.modes = ["h"]; ok(a.wanted(in: hidden) && !a.wanted(in: Mode()), "chosen modes only")
+        // In the notch.
+        p.c = Config(); notch.waiting = []; notch.close(); let c = Customs(), power = PowerService(); c.notch = notch
+        var once = Custom(); once.title = "Once"; once.when = .once; once.set = .now.addingTimeInterval(-100); once.date = .now.addingTimeInterval(-50); var app = Custom(); app.title = "App"; app.when = .app; app.apps = ["a.b"]; app.pill = true; app.size = 1.4; var link = Custom(); link.title = "Link"; link.when = .link; link.on = false; p.c.custom = [once, app, link]
+        func title() -> String? { if case .hud(.notice(let x)) = notch.mode { x.title } else { nil } }
+        c.check(); same(title(), "Once", "shown"); same(p.c.custom[0].on, false, "and switched off"); notch.close(); c.check(); same(title(), nil, "never again"); c.opened("other"); same(title(), nil, "another app")
+        c.opened("a.b"); same(title(), "App", "by app"); same(p.style(of: .notice(app.notice)).style, .pill, "own style"); same(NotchLayout.popup(.notice(app.notice)), 1.4, "own size"); p.mode.popups["custom"] = .init(on: false); notch.close(); c.opened("a.b"); same(title(), "App", "alert switches do not touch it")
+        notch.showHUD(.volume); ok(notch.waiting.first?.title == "App", "volume does not swallow it"); notch.waiting = []; notch.close()
+        ok(c.open(URL(string: link.link)!), "our link"); same(title(), nil, "switched off"); p.c.custom[2].on = true; c.open(URL(string: link.link)!); same(title(), "Link", "by link"); notch.close(); ok(c.open(URL(string: "opennotch://notify/none?title=Evil")!), "unknown link"); same(title(), nil, "a link brings no text of its own"); ok(!c.open(URL(string: "opennotch://spotify?code=1")!), "other links pass"); _ = power
+        // The real timer.
+        var soon = Custom(); soon.title = "Soon"; soon.when = .once; soon.set = .now; soon.date = .now.addingTimeInterval(1.2); p.c.custom = [soon]; c.seen = .now; c.check(); same(title(), nil, "not yet"); ok(until(5) { title() == "Soon" }, "the timer shows it"); notch.close()
+        soon.sound = "Glass"; notch.show(soon.notice); same(Chime.played, 0, "checks make no sound"); notch.close()
+        var long = Custom(); long.detail = String(repeating: "word ", count: 14); ok(PopupSize.of(.notice(long.notice), playing: false).height > 70, "room for two lines")
+    }
     static func bar() {
         let p = Prefs.shared, m = AppModel.shared, n = m.notch, before = p.c; defer { p.c = before; n.close() }
         p.c = Config(); same(p.tabs, [.home, .music, .timer, .shelf], "favourites"); same(p.more.count, 13, "the rest"); same(Set(p.tabs + p.more), Set(p.pages), "no page is lost")
@@ -221,7 +255,7 @@ import PDFKit
         while Date.now < end {
             for g in Page.allCases { m.notch.open(g); Pictures.spin(0.03); m.notch.showAll = true; Pictures.spin(0.02) }; m.notch.close(); Pictures.spin(0.03)
             for e in Event.allCases { p.preview(e); Pictures.spin(0.008) }; p.mode.look = Look.presets[rounds % Look.presets.count]; p.pick(Mode.presets[rounds % Mode.presets.count].id); m.notch.fileDrag(true); Pictures.spin(0.03); m.notch.fileDrag(false)
-            for i in 0..<40 { m.notch.show(.init(event: .claudeDone, icon: "x", tint: .red, title: "\(i)")) }; ok(m.notch.waiting.count <= 12); m.notch.close(); rounds += 1; marks.append(memory())
+            for n in NotifyPane.ideas { m.notch.showHUD(.notice(n.notice), preview: true); Pictures.spin(0.008) }; for i in 0..<40 { m.notch.show(.init(event: .claudeDone, icon: "x", tint: .red, title: "\(i)")) }; ok(m.notch.waiting.count <= 12); m.notch.close(); rounds += 1; marks.append(memory())
         }
         p.c = usual; let q = marks.count / 3, mid = marks[q..<(2 * q)].reduce(0, +) / Double(max(1, q)), late = marks[(2 * q)...].reduce(0, +) / Double(max(1, marks.count - 2 * q))
         print("every 10 rounds:", stride(from: 0, to: marks.count, by: 10).map { Int(marks[$0]) })

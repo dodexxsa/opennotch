@@ -11,7 +11,7 @@ struct DropView: View {
             DropHalf(icon: "arrow.down.to.line", title: "Drop to keep it", detail: n == 0 ? T("It stays until you remove it") : T("%@ already here", "\(n)"), tint: Ink.blue) { shelf.receive($0) }
             DropHalf(icon: "dot.radiowaves.up.forward", title: "AirDrop", detail: "Send it right away", tint: Ink.green) { shelf.receive($0, airdrop: true) }
             if LocalSend.app != nil { DropHalf(icon: "paperplane.fill", title: "LocalSend", detail: "To any device nearby", tint: Ink.amber) { pb in
-                let u = ShelfIntake.files(pb); AppModel.shared.notch.endDrop(); guard !u.isEmpty else { NSSound.beep(); return false }; LocalSend.send(u); return true } }
+                let u = ShelfIntake.files(pb); AppModel.shared.notch.endDrop(); guard !u.isEmpty else { Chime.beep(); return false }; LocalSend.send(u); return true } }
         }.padding(.init(top: 14, leading: 14, bottom: 16, trailing: 14))
     }
 }

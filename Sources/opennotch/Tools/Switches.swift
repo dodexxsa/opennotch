@@ -31,7 +31,7 @@ enum QuickSwitch: String, CaseIterable, Identifiable { case dark, wifi, bluetoot
     static func flip(_ q: QuickSwitch) {
         switch q {
         case .dark: setDark?(!(getDark?() ?? false))
-        case .wifi: if let i = CWWiFiClient.shared().interface() { do { try i.setPower(!i.powerOn()) } catch { NSSound.beep() } }
+        case .wifi: if let i = CWWiFiClient.shared().interface() { do { try i.setPower(!i.powerOn()) } catch { Chime.beep() } }
         case .bluetooth: if btAllowed { setBT?(getBT?() == 1 ? 0 : 1) } else { Permission.bluetooth.request() }
         case .mic: muteMic(!micMuted)
         case .night: if let n = night, let on = nightOn, let m = class_getInstanceMethod(type(of: n), NSSelectorFromString("setEnabled:")) { typealias F = @convention(c) (AnyObject, Selector, Bool) -> Bool; _ = unsafeBitCast(method_getImplementation(m), to: F.self)(n, NSSelectorFromString("setEnabled:"), !on) }

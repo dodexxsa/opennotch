@@ -34,7 +34,7 @@ struct ShelfItem: Identifiable, Equatable { var id: UUID, url: URL, name: String
             let u = u.standardizedFileURL
             guard !(entries + new).contains(where: { $0.path == u.path }) else { continue }
             do { new.append(store.isTemporary(u) && !u.path.hasPrefix(store.copies.path) ? try store.adopt(u) : store.entry(u)) }
-            catch { NSLog("opennotch: could not keep \(u.lastPathComponent): \(error)"); NSSound.beep() }
+            catch { NSLog("opennotch: could not keep \(u.lastPathComponent): \(error)"); Chime.beep() }
         }
         insert(new)
     }
@@ -89,7 +89,7 @@ let lost = Set(items.filter(\.missing).map(\.id))
 
     // MARK: Actions
 
-    func open(_ id: UUID) { let t = targets(id); if t.isEmpty { NSSound.beep() } else { t.forEach { NSWorkspace.shared.open($0.url) } } }
+    func open(_ id: UUID) { let t = targets(id); if t.isEmpty { Chime.beep() } else { t.forEach { NSWorkspace.shared.open($0.url) } } }
     func reveal(_ id: UUID) { let t = targets(id); if !t.isEmpty { NSWorkspace.shared.activateFileViewerSelecting(t.map(\.url)) } }
     func copy(_ id: UUID) {
         let t = targets(id); guard !t.isEmpty else { return }
@@ -110,7 +110,7 @@ let lost = Set(items.filter(\.missing).map(\.id))
     /// Hands files to the Mac's own AirDrop window, where the person picks who gets them.
     func airdrop(_ urls: [URL]) {
         let files = urls.filter { FileManager.default.fileExists(atPath: $0.path) }
-        guard !files.isEmpty, let s = NSSharingService(named: .sendViaAirDrop), s.canPerform(withItems: files) else { NSSound.beep(); return }
+        guard !files.isEmpty, let s = NSSharingService(named: .sendViaAirDrop), s.canPerform(withItems: files) else { Chime.beep(); return }
         notch?.close(); NSApp.activate(); s.perform(withItems: files)
     }
 
@@ -137,7 +137,7 @@ let lost = Set(items.filter(\.missing).map(\.id))
         return true
     }
     private func keep(_ l: (name: String, data: Data)) {
-        do { insert([try store.write(l.data, name: l.name)]) } catch { NSLog("opennotch: could not keep \(l.name): \(error)"); NSSound.beep() }
+        do { insert([try store.write(l.data, name: l.name)]) } catch { NSLog("opennotch: could not keep \(l.name): \(error)"); Chime.beep() }
     }
     private func fetch(_ r: NSFilePromiseReceiver, fallback: (name: String, data: Data)?) {
         let ticket = UUID(), store = store
@@ -150,7 +150,7 @@ let lost = Set(items.filter(\.missing).map(\.id))
             if let error { NSLog("opennotch: promised file failed: \(error)") }
             DispatchQueue.main.async { MainActor.assumeIsolated { [weak self] in
                 guard let self else { return }
-                if let kept { self.insert([kept]) } else if let fallback { self.keep(fallback) } else { NSSound.beep() }
+                if let kept { self.insert([kept]) } else if let fallback { self.keep(fallback) } else { Chime.beep() }
                 left -= 1
                 if left <= 0 { self.arriving.remove(ticket); try? FileManager.default.removeItem(at: folder) }
             } }

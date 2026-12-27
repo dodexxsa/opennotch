@@ -29,7 +29,7 @@ import ServiceManagement
     }
     /// Opening the app again shows Settings; opening an .opennotch file offers to import it.
     func applicationShouldHandleReopen(_ a: NSApplication, hasVisibleWindows v: Bool) -> Bool { Prefs.shared.c.setupDone ? SettingsWindow.show() : SetupWindow.show(); return false }
-    func application(_ a: NSApplication, open urls: [URL]) { urls.filter { $0.scheme == "opennotch" }.prefix(1).forEach(SpotifyAccount.shared.answer); urls.filter { $0.isFileURL }.prefix(1).forEach(SettingsFile.open) }
+    func application(_ a: NSApplication, open urls: [URL]) { urls.filter { $0.scheme == "opennotch" }.prefix(1).forEach { if !AppModel.shared.customs.open($0) { SpotifyAccount.shared.answer($0) } }; urls.filter { $0.isFileURL }.prefix(1).forEach(SettingsFile.open) }
     func applicationShouldTerminate(_ a: NSApplication) -> NSApplication.TerminateReply { Relaunch.leaving(); return .terminateNow }
     func applicationWillTerminate(_ n: Notification) { LockShow.close(); Prefs.shared.saveNow(); AppModel.shared.notes.saveNow(); AppModel.shared.tools.leave(); AppModel.shared.awake.stop() }
 }

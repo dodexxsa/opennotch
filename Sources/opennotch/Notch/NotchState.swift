@@ -21,6 +21,9 @@ struct Notice: Equatable {
     var page: Page?
     var action: NoticeAction?
     var seconds = 3.5
+    /// Set when it does not follow the style of its event.
+    var own: EventStyle?
+    var chime = ""
 }
 enum HUDKind: Equatable { case volume, brightness, notice(Notice)
     var event: Event { switch self { case .volume: .volume; case .brightness: .brightness; case .notice(let n): n.event } } }
@@ -45,7 +48,7 @@ enum NotchMode: Equatable { case closed, open, hud(HUDKind), drop, snap }
         if on { holdOpen = false; waiting = waiting.filter { Self.keeps($0) }; hudTimer?.invalidate(); set(.closed) } else { showWaiting(after: 1.5) }
     }
     /// Messages worth showing late, after the Mac was locked or busy.
-    private static func keeps(_ n: Notice) -> Bool { [.claudeDone, .claudeWaiting, .claudeLimit, .download, .progress, .meeting, .recording].contains(n.event) }
+    private static func keeps(_ n: Notice) -> Bool { [.claudeDone, .claudeWaiting, .claudeLimit, .download, .progress, .meeting, .recording, .custom].contains(n.event) }
     private var hudTimer: Timer?
     static var spring: Animation? { switch Ink.look.motion { case .none: nil; case .calm: .smooth(duration: 0.5); case .normal: .spring(response: 0.38, dampingFraction: 0.74); case .bouncy: .spring(response: 0.42, dampingFraction: 0.58) } }
 
@@ -62,7 +65,7 @@ enum NotchMode: Equatable { case closed, open, hud(HUDKind), drop, snap }
     private(set) var waiting: [Notice] = []
     /// Shows a message now, or as soon as the notch is free. None are lost: several wait in line.
     func show(_ n: Notice) {
-        guard Prefs.shared.style(n.event).on else { return }
+        guard Prefs.shared.style(n).on else { return }
         if locked { if Self.keeps(n) { line(n) }; return }
         if case .hud(.notice(let now)) = mode, now != n { line(n); return }
         if mode == .open || mode == .drop || mode == .snap || holdOpen { line(n) } else { showHUD(.notice(n)) }
@@ -76,9 +79,11 @@ enum NotchMode: Equatable { case closed, open, hud(HUDKind), drop, snap }
         }
     }
     func showHUD(_ k: HUDKind, preview: Bool = false) {
-        let s = Prefs.shared.style(k.event)
+        let s = Prefs.shared.style(of: k)
         guard !locked, !holdOpen, mode != .drop, mode != .snap, s.on || preview else { return }
-        var time = 1.4; if case .notice(let n) = k { time = n.seconds; if case .hud(k) = mode {} else if s.sound { NSSound(named: "Pop")?.play() } }
+        var time = 1.4; if case .notice(let n) = k { time = n.seconds; if case .hud(k) = mode {} else if s.sound { Chime.play(n.chime.isEmpty ? "Pop" : n.chime) } }
+        // Changing the volume must not swallow a message that was still up.
+        if case .hud(.notice(let up)) = mode, Self.keeps(up) { if case .notice = k {} else { waiting.insert(up, at: 0) } }
         if s.seconds > 0 { time = s.seconds }
         set(.hud(k)); hudTimer?.invalidate()
         hudTimer = Timer.scheduledTimer(withTimeInterval: time, repeats: false) { [weak self] _ in

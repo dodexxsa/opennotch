@@ -12,7 +12,7 @@ import IOKit.pwr_mgt
     private func begin(_ end: Date?) {
         stop()
         let kind = Prefs.shared.c.awakeDisplay ? kIOPMAssertionTypePreventUserIdleDisplaySleep : kIOPMAssertionTypePreventUserIdleSystemSleep
-        guard IOPMAssertionCreateWithName(kind as CFString, IOPMAssertionLevel(kIOPMAssertionLevelOn), "opennotch keep awake" as CFString, &id) == kIOReturnSuccess else { NSSound.beep(); return }
+        guard IOPMAssertionCreateWithName(kind as CFString, IOPMAssertionLevel(kIOPMAssertionLevelOn), "opennotch keep awake" as CFString, &id) == kIOReturnSuccess else { Chime.beep(); return }
         on = true; until = end
         if let end { let t = Timer(fire: end, interval: 0, repeats: false) { [weak self] _ in MainActor.assumeIsolated { self?.stop() } }; RunLoop.main.add(t, forMode: .common); timer = t }
     }

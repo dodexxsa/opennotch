@@ -3,13 +3,17 @@ import SwiftUI
 /// Every pop-up is described the same way, then drawn in the style chosen for that kind of event.
 struct PopupContent { var event: Event, icon: String, tint: Color, title: String, detail = "", level: Double? = nil, value = "", set: ((Double) -> Void)? = nil, song = false, page: Page? = nil, action: NoticeAction? = nil }
 
+extension Notice {
+    /// Needs a second line for its text.
+    var long: Bool { event == .custom && detail.count > (action == nil ? 38 : 30) }
+}
 enum PopupSize {
     @MainActor static func of(_ k: HUDKind, playing: Bool, style: MeterStyle? = nil) -> CGSize {
-        let s = style ?? Prefs.shared.style(k.event).style
-        var level = true, action = false, title = false
-        if case .notice(let n) = k { level = n.level != nil; action = n.action != nil; title = true }
+        let s = style ?? Prefs.shared.style(of: k).style
+        var level = true, action = false, title = false, long = false
+        if case .notice(let n) = k { level = n.level != nil; action = n.action != nil; title = true; long = n.long }
         if s == .pill { return .init(width: action ? 420 : title ? 340 : 270, height: 36) }
-        guard level else { return .init(width: action ? 400 : 330, height: 66) }
+        guard level else { return .init(width: action || long ? 400 : 330, height: long ? 84 : 66) }
         var h: CGFloat = switch s { case .ticks, .blocks, .bar, .wave: title ? 98 : 64; case .ring: title ? 78 : 84; case .number: 92; case .slim: title ? 74 : 42; case .pill: 36 }
         if !title, playing, s != .slim, s != .ring, s != .number { h += 40 }
         return .init(width: action ? 400 : s == .ring && !title ? 230 : 330, height: h)
@@ -29,7 +33,7 @@ struct PopupView: View {
                      set: { if bright { levels.setBrightness($0) } else { levels.setVolume($0) }; AppModel.shared.notch.showHUD(kind) }, song: spotify.isPlaying && !Prefs.shared.mode.hideNames)
     }
     var body: some View {
-        let s = Prefs.shared.style(kind.event); var c = content
+        let s = Prefs.shared.style(of: kind); var c = content
         let _ = { if !s.color.isEmpty { c.tint = Color(hex: s.color) } }()
         PopupBody(c: c, style: s.style).animation(.snappy(duration: 0.18), value: c.level)
             .accessibilityElement(children: c.action == nil ? .ignore : .contain).accessibilityLabel(c.title + (c.detail.isEmpty ? "" : ", " + c.detail)).accessibilityValue(c.value)
@@ -64,15 +68,15 @@ struct PopupBody: View {
         Group {
             if style == .pill { pill } else if c.level == nil { text.frame(maxHeight: .infinity) } else if c.set == nil { notice } else { level }
         }
-        .contentShape(Rectangle()).onTapGesture { if let p = c.page { AppModel.shared.notch.open(p) } }
+        .contentShape(Rectangle()).onTapGesture { if let p = c.page { AppModel.shared.notch.open(p) } else if c.event == .custom { AppModel.shared.notch.close() } }
     }
     private func icon(_ s: CGFloat) -> some View {
-        Group { if [.claudeDone, .claudeLimit].contains(c.event) { ClaudeMark().fill(Ink.coral).frame(width: s * 1.25, height: s * 1.25) } else { Image(systemName: c.icon).font(.icon(size: s, weight: .medium)).foregroundStyle(c.tint).contentTransition(.symbolEffect(.replace.offUp)) } }
+        Group { if [.claudeDone, .claudeLimit].contains(c.event) { ClaudeMark().fill(Ink.coral).frame(width: s * 1.25, height: s * 1.25) } else { if c.event == .custom, Custom.isEmoji(c.icon) { Text(c.icon).font(.system(size: s * 1.15)) } else { Image(systemName: c.icon).font(.icon(size: s, weight: .medium)).foregroundStyle(c.tint).contentTransition(.symbolEffect(.replace.offUp)) } } }
     }
     private var titles: some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(c.title).font(.ui(size: 14, weight: .semibold)).lineLimit(1).truncationMode(.middle)
-            if !c.detail.isEmpty { Text(c.detail).font(.ui(size: 12)).foregroundStyle(Ink.second).lineLimit(1) }
+            if !c.detail.isEmpty { Text(c.detail).font(.ui(size: 12)).foregroundStyle(Ink.second).lineLimit(c.event == .custom && style != .pill ? 2 : 1) }
         }
     }
     @ViewBuilder private var button: some View {
@@ -82,7 +86,7 @@ struct PopupBody: View {
         }
     }
     private var value: some View { Text(c.value).font(.ui(size: 16, weight: .semibold)).monospacedDigit().lineLimit(1).fixedSize().contentTransition(.numericText(value: c.level ?? 0)) }
-    private var text: some View { HStack(spacing: 12) { icon(19).frame(width: 27); titles; Spacer(minLength: 0); button }.padding(.horizontal, 20) }
+    private var text: some View { HStack(spacing: 12) { icon(19).frame(width: 27); titles.frame(maxWidth: .infinity, alignment: .leading); button }.padding(.horizontal, 20) }
 
     private var pill: some View {
         HStack(spacing: 9) {

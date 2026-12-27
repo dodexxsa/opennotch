@@ -44,18 +44,20 @@ enum MeterStyle: String, Codable, CaseIterable { case ticks, bar, ring, blocks, 
     var label: String { switch self { case .ticks: "Ticks"; case .bar: "Bar"; case .ring: "Ring"; case .blocks: "Blocks"; case .number: "Big number"; case .slim: "Slim line"; case .pill: "Pill"; case .wave: "Wave" } } }
 
 enum Event: String, Codable, CaseIterable, Identifiable {
-    case volume, brightness, plugged, unplugged, low, full, deviceOn, deviceOff, drive, claudeDone, claudeWaiting, claudeLimit, timer, focus, rain, meeting, download, progress, privacy, song, recording
+    case volume, brightness, plugged, unplugged, low, full, deviceOn, deviceOff, drive, claudeDone, claudeWaiting, claudeLimit, timer, focus, rain, meeting, download, progress, privacy, song, recording, custom
     var id: String { rawValue }
     var label: String { switch self {
         case .volume: "Volume"; case .brightness: "Brightness"; case .plugged: "Plugged in"; case .unplugged: "On battery"; case .low: "Battery low"; case .full: "Fully charged"
         case .deviceOn: "Device connected"; case .deviceOff: "Device disconnected"; case .drive: "Drives"; case .claudeDone: "Claude finished"; case .claudeWaiting: "Claude needs you"; case .claudeLimit: "Claude limit"
         case .timer: "Timer done"; case .focus: "Focus sessions"; case .rain: "Rain soon"; case .meeting: "Meetings"; case .download: "Download finished"; case .progress: "App progress finished"
-        case .privacy: "Camera and microphone"; case .song: "New song"; case .recording: "Screen recording" } }
+        case .privacy: "Camera and microphone"; case .song: "New song"; case .recording: "Screen recording"; case .custom: "Custom notifications" } }
+    /// Everything set under Pop-ups. Your own notifications each carry their own style.
+    static let styled = allCases.filter { $0 != .custom }
     var icon: String { switch self {
         case .volume: "speaker.wave.2.fill"; case .brightness: "sun.max.fill"; case .plugged, .full: "bolt.fill"; case .unplugged: "battery.75percent"; case .low: "battery.0percent"
         case .deviceOn: "headphones"; case .deviceOff: "wave.3.right"; case .drive: "externaldrive.fill"; case .claudeDone: "checkmark.circle.fill"; case .claudeWaiting: "hand.raised.fill"; case .claudeLimit: "gauge.with.dots.needle.100percent"
         case .timer: "timer"; case .focus: "target"; case .rain: "cloud.rain.fill"; case .meeting: "video.fill"; case .download: "arrow.down.circle.fill"; case .progress: "circle.dashed"
-        case .privacy: "dot.circle.fill"; case .song: "music.note"; case .recording: "record.circle" } }
+        case .privacy: "dot.circle.fill"; case .song: "music.note"; case .recording: "record.circle"; case .custom: "bell.badge.fill" } }
     /// What the Preview button shows.
     @MainActor var sample: Notice { switch self {
         case .volume, .brightness: .init(event: self, icon: icon, tint: Ink.text, title: T(label), level: 0.6)
@@ -77,7 +79,8 @@ enum Event: String, Codable, CaseIterable, Identifiable {
         case .progress: .init(event: self, icon: icon, tint: Ink.green, title: "DaVinci Resolve", detail: T("Finished"))
         case .privacy: .init(event: self, icon: icon, tint: Ink.green, title: T("Camera is on"), detail: "FaceTime")
         case .song: .init(event: self, icon: icon, tint: Ink.accent, title: "Song", detail: "Artist")
-        case .recording: .init(event: self, icon: icon, tint: Ink.red, title: T("Recording saved"), detail: T("It is on the shelf")) } }
+        case .recording: .init(event: self, icon: icon, tint: Ink.red, title: T("Recording saved"), detail: T("It is on the shelf"))
+        case .custom: NotifyPane.ideas[0].notice } }
 }
 struct EventStyle: Codable, Equatable {
     var on = true, style = MeterStyle.ticks, color = "", seconds = 0.0, sound = false, size = 1.0
@@ -177,7 +180,8 @@ struct Config: Codable, Equatable {
     var petName = "Notchi", petColor = "#74B8FF", petHat = "none", petMoves = true
     var snapKeys = true, snapAssist = true, convertToShelf = true, convertQuality = 0.85
     // Only for this Mac, never exported.
+    var custom: [Custom] = []
     var vault = "", jellyfin = "", spotifyClient = "", reminders = "", setupDone = false, setupStep = 0
-    static let local = ["vault", "jellyfin", "spotifyClient", "reminders", "setupDone", "setupStep", "launcherLocal"]
+    static let local = ["custom", "vault", "jellyfin", "spotifyClient", "reminders", "setupDone", "setupStep", "launcherLocal"]
     func has(_ f: Feature) -> Bool { !off.contains(f) }
 }

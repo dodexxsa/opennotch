@@ -32,7 +32,7 @@ struct Todo: Identifiable, Equatable { var id: String, title: String, due: Date?
     func toggle(_ t: Todo) {
         guard let r = store.calendarItem(withIdentifier: t.id) as? EKReminder else { load(); return }
         r.isCompleted.toggle()
-        do { try store.save(r, commit: true) } catch { NSSound.beep(); return }
+        do { try store.save(r, commit: true) } catch { Chime.beep(); return }
         // Stays a moment, ticked, so a wrong click can be taken back.
         if let i = items.firstIndex(where: { $0.id == t.id }) { items[i].done = r.isCompleted }
         asked += 1; let n = asked; DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) { [weak self] in if self?.asked == n { self?.load() } }
@@ -41,7 +41,7 @@ struct Todo: Identifiable, Equatable { var id: String, title: String, due: Date?
         guard allowed, let list = lists.first(where: { $0.calendarIdentifier == Prefs.shared.c.reminders }) ?? store.defaultCalendarForNewReminders() ?? lists.first(where: \.allowsContentModifications) else { return false }
         let r = EKReminder(eventStore: store); r.calendar = list; let (title, due) = Self.parse(raw); guard !title.isEmpty else { return false }
         r.title = title; r.dueDateComponents = due; if due?.hour != nil, let d = due.flatMap({ Calendar.current.date(from: $0) }) { r.addAlarm(EKAlarm(absoluteDate: d)) }
-        do { try store.save(r, commit: true); load(); return true } catch { NSSound.beep(); return false }
+        do { try store.save(r, commit: true); load(); return true } catch { Chime.beep(); return false }
     }
     /// "Buy milk tomorrow 5pm" gets a date; "Buy milk" stays without one.
     nonisolated static func parse(_ raw: String, now: Date = .now) -> (String, DateComponents?) {

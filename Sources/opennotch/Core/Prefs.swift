@@ -41,6 +41,9 @@ func T(_ key: String, _ args: CVarArg...) -> String {
     }
     func pick(_ id: String) { automatic = nil; if c.active != id { c.active = id }; Automation.handPicked() }
     func style(_ e: Event) -> EventStyle { mode.style(e) }
+    /// A notification can bring its own style.
+    func style(_ n: Notice) -> EventStyle { n.own ?? mode.style(n.event) }
+    func style(of k: HUDKind) -> EventStyle { if case .notice(let n) = k { style(n) } else { mode.style(k.event) } }
     /// The pages on show: chosen in this mode, and belonging to a feature that is on.
     var pages: [Page] { let p = mode.shown.filter { $0.feature.map(c.has) ?? true }; return p.isEmpty ? [.home] : p }
     /// The pages with a button in the bar, in the person's order.
@@ -102,7 +105,7 @@ func T(_ key: String, _ args: CVarArg...) -> String {
     private(set) var beforeImport: Config?
     func apply(imported n: Config) {
         beforeImport = c; var n = n
-        n.vault = c.vault; n.jellyfin = c.jellyfin; n.spotifyClient = c.spotifyClient; n.reminders = c.reminders; n.setupDone = c.setupDone; n.setupStep = c.setupStep; automatic = nil; c = n
+        n.custom = c.custom; n.vault = c.vault; n.jellyfin = c.jellyfin; n.spotifyClient = c.spotifyClient; n.reminders = c.reminders; n.setupDone = c.setupDone; n.setupStep = c.setupStep; automatic = nil; c = n
     }
     func undoImport() { if let b = beforeImport { beforeImport = nil; c = b } }
 }

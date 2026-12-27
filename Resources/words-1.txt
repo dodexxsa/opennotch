@@ -299,3 +299,52 @@ Big number|Número grande|Große Zahl|Grand nombre|დიდი რიცხვ�
 Slim line|Línea fina|Feine Linie|Ligne fine|წვრილი ხაზი
 Pill|Píldora|Pille|Pilule|კაფსულა
 Wave|Onda|Welle|Onde|ტალღა
+Custom notifications|Notificaciones propias|Eigene Mitteilungen|Notifications personnalisées|საკუთარი შეტყობინებები
+Notification|Notificación|Mitteilung|Notification|შეტყობინება
+Once|Una vez|Einmal|Une fois|ერთხელ
+At a time of day|A una hora del día|Zu einer Uhrzeit|À une heure précise|დღის გარკვეულ დროს
+Again and again|Una y otra vez|Immer wieder|Régulièrement|პერიოდულად
+When an app opens|Cuando se abre una app|Wenn eine App startet|Quand une app s'ouvre|როცა აპი იხსნება
+When the battery falls to|Cuando la batería baje a|Wenn die Batterie sinkt auf|Quand la batterie descend à|როცა ბატარეა დაეცემა ნიშნულამდე
+When the battery is charged to|Cuando la batería se cargue hasta|Wenn die Batterie geladen ist auf|Quand la batterie est chargée à|როცა ბატარეა დაიტენება ნიშნულამდე
+Only from Shortcuts|Solo desde Atajos|Nur über Kurzbefehle|Seulement depuis Raccourcis|მხოლოდ Shortcuts-იდან
+Nothing|Nada|Nichts|Rien|არაფერი
+A website|Un sitio web|Eine Website|Un site web|ვებგვერდი
+An app|Una app|Eine App|Une app|აპი
+A page of the notch|Una página del notch|Eine Seite der Notch|Une page de l'encoche|ნოჩის გვერდი
+Drink some water|Bebe un poco de agua|Trink etwas Wasser|Buvez un peu d'eau|დალიეთ წყალი
+A glass now keeps the headache away|Un vaso ahora evita el dolor de cabeza|Ein Glas jetzt beugt Kopfschmerzen vor|Un verre maintenant évite le mal de tête|ერთი ჭიქა ახლა თავის ტკივილს აგარიდებთ
+Look away for a moment|Aparta la vista un momento|Schau kurz weg|Détournez les yeux un instant|ცოტა ხნით მზერა მოაშორეთ
+Rest your eyes on something far away|Descansa la vista en algo lejano|Ruh deine Augen auf etwas Fernem aus|Reposez vos yeux sur un point lointain|თვალები შორეულ საგანზე დაასვენეთ
+Stand up and stretch|Levántate y estírate|Steh auf und streck dich|Levez-vous et étirez-vous|ადექით და გაიჭიმეთ
+Two minutes are enough|Dos minutos bastan|Zwei Minuten genügen|Deux minutes suffisent|ორი წუთი საკმარისია
+Time for bed|Hora de dormir|Zeit fürs Bett|C'est l'heure de dormir|ძილის დროა
+Tomorrow is another day|Mañana será otro día|Morgen ist auch noch ein Tag|Demain est un autre jour|ხვალაც დღეა
+Charged enough|Carga suficiente|Genug geladen|Assez chargé|საკმარისად დაიტენა
+You can unplug the charger|Puedes desconectar el cargador|Du kannst das Ladegerät abziehen|Vous pouvez débrancher le chargeur|შეგიძლიათ დამტენი გამოაერთოთ
+Every %@ min|Cada %@ min|Alle %@ Min.|Toutes les %@ min|ყოველ %@ წუთში
+Make your own notifications. They appear in the notch when you say so.|Crea tus propias notificaciones. Aparecen en el notch cuando tú digas.|Erstelle eigene Mitteilungen. Sie erscheinen in der Notch, wann du willst.|Créez vos propres notifications. Elles apparaissent dans l'encoche quand vous le décidez.|შექმენით საკუთარი შეტყობინებები. ისინი ნოჩში მაშინ გამოჩნდება, როცა თქვენ გსურთ.
+Empty one|Una vacía|Leere Mitteilung|Une vide|ცარიელი
+They stay on this Mac and are not part of exported settings. macOS does not let an app read the notifications of other apps, so those cannot appear here.|Se quedan en este Mac y no forman parte de los ajustes exportados. macOS no permite que una app lea las notificaciones de otras, así que esas no pueden aparecer aquí.|Sie bleiben auf diesem Mac und gehören nicht zu exportierten Einstellungen. macOS lässt Apps die Mitteilungen anderer Apps nicht lesen, deshalb können diese hier nicht erscheinen.|Elles restent sur ce Mac et ne font pas partie des réglages exportés. macOS ne laisse pas une app lire les notifications des autres, elles ne peuvent donc pas apparaître ici.|ისინი ამ Mac-ზე რჩება და ექსპორტირებულ პარამეტრებში არ შედის. macOS აპს სხვა აპების შეტყობინებების წაკითხვის უფლებას არ აძლევს, ამიტომ ისინი აქ ვერ გამოჩნდება.
+Duplicate|Duplicar|Duplizieren|Dupliquer|დუბლირება
+When it appears|Cuándo aparece|Wann sie erscheint|Quand elle apparaît|როდის ჩნდება
+When|Cuándo|Wann|Quand|როდის
+This time has already passed.|Esa hora ya ha pasado.|Dieser Zeitpunkt ist schon vorbei.|Ce moment est déjà passé.|ეს დრო უკვე გავიდა.
+Battery is switched off under Alerts.|Batería está desactivada en Alertas.|Batterie ist unter Hinweise ausgeschaltet.|Batterie est désactivée dans Alertes.|ბატარეა გამორთულია გაფრთხილებებში.
+Copy the link|Copiar el enlace|Link kopieren|Copier le lien|ბმულის კოპირება
+Open this link in the Shortcuts app to show the notification at any moment.|Abre este enlace en la app Atajos para mostrar la notificación en cualquier momento.|Öffne diesen Link in der App Kurzbefehle, um die Mitteilung jederzeit zu zeigen.|Ouvrez ce lien dans l'app Raccourcis pour afficher la notification à tout moment.|გახსენით ეს ბმული Shortcuts აპში, რომ შეტყობინება ნებისმიერ დროს გამოჩნდეს.
+Every mode|Todos los modos|Jeder Modus|Tous les modes|ყველა რეჟიმი
+Modes that hide names, such as Presenting, skip it unless you pick them here.|Los modos que ocultan nombres, como Presentación, la omiten salvo que los elijas aquí.|Modi, die Namen verbergen, etwa Präsentieren, lassen sie aus, außer du wählst sie hier.|Les modes qui masquent les noms, comme Présentation, l'ignorent sauf si vous les choisissez ici.|რეჟიმები, რომლებიც სახელებს მალავს, მაგალითად პრეზენტაცია, მას გამოტოვებს, თუ აქ არ აირჩევთ.
+How it looks|Cómo se ve|Wie sie aussieht|Son apparence|როგორ გამოიყურება
+Or an emoji|O un emoji|Oder ein Emoji|Ou un emoji|ან ემოჯი
+Banner|Banner|Banner|Bannière|ბანერი
+Stays until you click it, for up to 10 minutes|Se queda hasta que hagas clic, 10 minutos como máximo|Bleibt bis zum Klick, höchstens 10 Minuten|Reste jusqu'au clic, 10 minutes au plus|რჩება დაწკაპუნებამდე, მაქსიმუმ 10 წუთი
+No sound|Sin sonido|Kein Ton|Aucun son|ხმის გარეშე
+What it opens|Qué abre|Was sie öffnet|Ce qu'elle ouvre|რას ხსნის
+Address|Dirección|Adresse|Adresse|მისამართი
+This is not a web address.|Esto no es una dirección web.|Das ist keine Webadresse.|Ce n'est pas une adresse web.|ეს ვებმისამართი არ არის.
+App|App|App|App|აპი
+Page|Página|Seite|Page|გვერდი
+Choose an app…|Elegir una app…|App wählen…|Choisir une app…|აპის არჩევა…
+Words on the button|Texto del botón|Text auf der Taste|Texte du bouton|ტექსტი ღილაკზე
+Shortcuts app|App Atajos|App „Kurzbefehle“|App Raccourcis|Shortcuts აპი

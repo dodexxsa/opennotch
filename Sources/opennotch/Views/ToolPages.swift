@@ -194,7 +194,7 @@ struct NotesPage: View {
                 HStack(spacing: 14) {
                     if notes.deleted != nil { TextButton("Undo delete", Ink.accent) { notes.undo() } } else if !sent.isEmpty { Text(sent).foregroundStyle(Ink.green).lineLimit(1) }
                     Spacer()
-                    if let v = vault, let n = notes.notes.first(where: { $0.id == notes.chosen }), !n.text.isEmpty { TextButton("Send to Obsidian") { do { try Notes.send(n, to: v); sent = T("Saved in %@", v.lastPathComponent) } catch { sent = ""; NSSound.beep() } } }
+                    if let v = vault, let n = notes.notes.first(where: { $0.id == notes.chosen }), !n.text.isEmpty { TextButton("Send to Obsidian") { do { try Notes.send(n, to: v); sent = T("Saved in %@", v.lastPathComponent) } catch { sent = ""; Chime.beep() } } }
                     if let id = notes.chosen { TextButton("Delete") { notes.delete(id) } }
                 }.frame(height: 26)
             }
@@ -235,7 +235,7 @@ struct LauncherGrid: View {
         LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: columns), spacing: 8) {
             ForEach(prefs.c.launcher.prefix(limit), id: \.self) { p in
                 let name = FileManager.default.displayName(atPath: p).replacingOccurrences(of: ".app", with: "")
-                Button { if !editing { AppModel.shared.notch.close(); if !NSWorkspace.shared.open(URL(fileURLWithPath: p)) { NSSound.beep() } } } label: {
+                Button { if !editing { AppModel.shared.notch.close(); if !NSWorkspace.shared.open(URL(fileURLWithPath: p)) { Chime.beep() } } } label: {
                     VStack(spacing: 4) { Image(nsImage: NSWorkspace.shared.icon(forFile: p)).resizable().frame(width: 44, height: 44); Text(name).font(.ui(size: 11.5)).lineLimit(1) }.frame(maxWidth: .infinity).contentShape(Rectangle())
                 }.buttonStyle(IconStyle()).help(name)
                     .overlay(alignment: .topTrailing) { if editing { Button { withAnimation(.snappy) { prefs.c.launcher.removeAll { $0 == p } } } label: { Image(systemName: "minus.circle.fill").font(.icon(size: 17)).symbolRenderingMode(.palette).foregroundStyle(Ink.inverse, Ink.red) }.buttonStyle(.plain).accessibilityLabel(T("Remove %@", name)) } }
