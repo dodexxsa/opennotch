@@ -1,0 +1,441 @@
+Volume|Volumen|Lautstärke|Volume|ხმა
+Brightness|Brillo|Helligkeit|Luminosité|სიკაშკაშე
+Battery low|Batería baja|Batterie schwach|Batterie faible|ბატარეა იწურება
+Fully charged|Carga completa|Voll geladen|Chargée à fond|სრულად დამუხტულია
+Device connected|Dispositivo conectado|Gerät verbunden|Appareil connecté|მოწყობილობა დაკავშირდა
+Device disconnected|Dispositivo desconectado|Gerät getrennt|Appareil déconnecté|მოწყობილობა გაითიშა
+Drives|Discos|Laufwerke|Disques|დისკები
+Claude finished|Claude ha terminado|Claude ist fertig|Claude a terminé|Claude-მა დაასრულა
+Claude needs you|Claude te necesita|Claude braucht dich|Claude a besoin de vous|Claude-ს სჭირდებით
+Claude limit|Límite de Claude|Claude-Limit|Limite de Claude|Claude-ის ლიმიტი
+Claude limit: %@|Límite de Claude: %@|Claude-Limit: %@|Limite de Claude : %@|Claude-ის ლიმიტი: %@
+Timer done|Temporizador terminado|Timer fertig|Minuteur terminé|ტაიმერი დასრულდა
+Rain soon|Lluvia pronto|Bald Regen|Pluie bientôt|მალე იწვიმებს
+Meetings|Reuniones|Meetings|Réunions|შეხვედრები
+Download finished|Descarga terminada|Download fertig|Téléchargement terminé|ჩამოტვირთვა დასრულდა
+App progress finished|Progreso de app terminado|App-Vorgang fertig|Progression d'app terminée|აპის პროცესი დასრულდა
+Camera and microphone|Cámara y micrófono|Kamera und Mikrofon|Caméra et micro|კამერა და მიკროფონი
+New song|Canción nueva|Neuer Song|Nouveau titre|ახალი სიმღერა
+Screen recording|Grabación de pantalla|Bildschirmaufnahme|Enregistrement d'écran|ეკრანის ჩაწერა
+Charging|Cargando|Wird geladen|En charge|იმუხტება
+%@ to full|%@ para completar|%@ bis voll|%@ avant la charge complète|%@ სრულ დამუხტვამდე
+%@ left|Quedan %@|Noch %@|%@ restantes|დარჩა %@
+Connected|Conectado|Verbunden|Connecté|დაკავშირებულია
+Disconnected|Desconectado|Getrennt|Déconnecté|გათიშულია
+Ejected|Expulsado|Ausgeworfen|Éjecté|ამოღებულია
+Resets %@|Se renueva %@|Neu ab %@|Réinitialisé %@|განახლდება: %@
+now|ahora|jetzt|maintenant|ახლა
+in %@|en %@|in %@|dans %@|%@-ში
+Time is up|Se acabó el tiempo|Die Zeit ist um|C'est l'heure|დრო ამოიწურა
+Time for a break|Hora de descansar|Zeit für eine Pause|C'est l'heure de la pause|შესვენების დროა
+Time for a long break|Hora de un descanso largo|Zeit für eine lange Pause|C'est l'heure d'une longue pause|გრძელი შესვენების დროა
+%@ min|%@ min|%@ Min.|%@ min|%@ წთ
+min|min|Min.|min|წთ
+Rain in %@ min|Lluvia en %@ min|Regen in %@ Min.|Pluie dans %@ min|წვიმა %@ წუთში
+Take an umbrella|Lleva paraguas|Nimm einen Schirm mit|Prenez un parapluie|ქოლგა წაიღეთ
+Starts in %@ min|Empieza en %@ min|Beginnt in %@ Min.|Commence dans %@ min|იწყება %@ წუთში
+Starts now|Empieza ahora|Beginnt jetzt|Commence maintenant|ახლა იწყება
+Join|Unirse|Beitreten|Rejoindre|შეერთება
+Downloaded|Descargado|Geladen|Téléchargé|ჩამოტვირთულია
+Finished|Terminado|Fertig|Terminé|დასრულდა
+Camera is on|Cámara encendida|Kamera ist an|Caméra activée|კამერა ჩართულია
+Microphone is on|Micrófono encendido|Mikrofon ist an|Micro activé|მიკროფონი ჩართულია
+Another app|Otra app|Eine andere App|Une autre app|სხვა აპი
+Song|Canción|Song|Titre|სიმღერა
+Recording saved|Grabación guardada|Aufnahme gesichert|Enregistrement sauvegardé|ჩანაწერი შენახულია
+It is on the shelf|Está en el estante|Sie liegt auf der Ablage|Il est sur l'étagère|თაროზეა
+Calendar|Calendario|Kalender|Calendrier|კალენდარი
+Weather|Tiempo|Wetter|Météo|ამინდი
+Timer|Temporizador|Timer|Minuteur|ტაიმერი
+Files|Archivos|Dateien|Fichiers|ფაილები
+Mac stats|Estado del Mac|Mac-Werte|État du Mac|Mac-ის მონაცემები
+Launcher|Lanzador|Starter|Lanceur|გამშვები
+Switches|Interruptores|Schalter|Interrupteurs|გადამრთველები
+Clock|Reloj|Uhr|Horloge|საათი
+Next event|Próximo evento|Nächster Termin|Prochain événement|შემდეგი მოვლენა
+Date|Fecha|Datum|Date|თარიღი
+Time|Hora|Uhrzeit|Heure|დრო
+Timer and focus|Temporizador y concentración|Timer und Fokus|Minuteur et concentration|ტაიმერი და ფოკუსი
+Minutes to event|Minutos hasta el evento|Minuten bis zum Termin|Minutes avant l'événement|წუთები მოვლენამდე
+Downloads and progress|Descargas y progreso|Downloads und Fortschritt|Téléchargements et progression|ჩამოტვირთვები და პროგრესი
+Music bars|Barras de música|Musikbalken|Barres musicales|მუსიკის ზოლები
+Game time|Tiempo de juego|Spielzeit|Temps de jeu|თამაშის დრო
+Files on the shelf|Archivos en el estante|Dateien auf der Ablage|Fichiers sur l'étagère|ფაილები თაროზე
+Temperature|Temperatura|Temperatur|Température|ტემპერატურა
+Processor|Procesador|Prozessor|Processeur|პროცესორი
+Network speed|Velocidad de red|Netzwerktempo|Vitesse du réseau|ქსელის სიჩქარე
+To-dos left|Tareas pendientes|Offene Aufgaben|Tâches restantes|დარჩენილი საქმეები
+Everyday|Diario|Alltag|Quotidien|ყოველდღიური
+Gaming|Juegos|Spielen|Jeu|თამაში
+School|Estudio|Schule|École|სკოლა
+Work|Trabajo|Arbeit|Travail|სამუშაო
+Movie|Cine|Film|Film|ფილმი
+Sleep|Dormir|Schlafen|Sommeil|ძილი
+Presenting|Presentación|Präsentieren|Présentation|პრეზენტაცია
+Volume and brightness|Volumen y brillo|Lautstärke und Helligkeit|Volume et luminosité|ხმა და სიკაშკაშე
+Calendar and meetings|Calendario y reuniones|Kalender und Meetings|Calendrier et réunions|კალენდარი და შეხვედრები
+Bluetooth and drives|Bluetooth y discos|Bluetooth und Laufwerke|Bluetooth et disques|Bluetooth და დისკები
+Clipboard history|Historial del portapapeles|Verlauf der Zwischenablage|Historique du presse-papiers|ბუფერის ისტორია
+Downloads and app progress|Descargas y progreso de apps|Downloads und App-Fortschritt|Téléchargements et progression des apps|ჩამოტვირთვები და აპების პროგრესი
+Camera and microphone lights|Luces de cámara y micrófono|Kamera- und Mikrofonlicht|Témoins caméra et micro|კამერისა და მიკროფონის ნათურები
+Open when dragging files|Abrir al arrastrar archivos|Beim Ziehen von Dateien öffnen|Ouvrir en glissant des fichiers|ფაილების გადათრევისას გახსნა
+Main screen|Pantalla principal|Hauptbildschirm|Écran principal|მთავარი ეკრანი
+Built-in screen|Pantalla integrada|Eingebauter Bildschirm|Écran intégré|ჩაშენებული ეკრანი
+Screen with the pointer|Pantalla con el puntero|Bildschirm mit dem Zeiger|Écran avec le pointeur|ეკრანი, სადაც მაჩვენებელია
+All screens|Todas las pantallas|Alle Bildschirme|Tous les écrans|ყველა ეკრანი
+Accessibility|Accesibilidad|Bedienungshilfen|Accessibilité|Accessibility
+Control of Spotify and Music|Control de Spotify y Música|Steuerung von Spotify und Musik|Contrôle de Spotify et Musique|Spotify-ისა და Music-ის მართვა
+Reminders|Recordatorios|Erinnerungen|Rappels|შეხსენებები
+Location|Ubicación|Standort|Position|მდებარეობა
+Downloads folder|Carpeta Descargas|Downloads-Ordner|Dossier Téléchargements|ჩამოტვირთვების საქაღალდე
+Camera|Cámara|Kamera|Caméra|კამერა
+Microphone|Micrófono|Mikrofon|Micro|მიკროფონი
+Shows volume and brightness in the notch instead of the Mac's own pop-up, snaps windows, and reads progress bars of apps|Muestra volumen y brillo en el notch en vez del aviso del Mac, encaja ventanas y lee barras de progreso|Zeigt Lautstärke und Helligkeit in der Notch statt der Mac-Anzeige, dockt Fenster an und liest Fortschrittsbalken|Affiche volume et luminosité dans l'encoche à la place de la bulle du Mac, ancre les fenêtres et lit les barres de progression|ხმასა და სიკაშკაშეს ნოჩში აჩვენებს, ამაგრებს ფანჯრებს და კითხულობს აპების პროგრესს
+Shows and controls what plays in Spotify and Apple Music|Muestra y controla lo que suena en Spotify y Apple Music|Zeigt und steuert, was in Spotify und Apple Music läuft|Affiche et contrôle la lecture de Spotify et Apple Music|აჩვენებს და მართავს Spotify-სა და Apple Music-ს
+Shows your events, adds and moves them, and reminds you of meetings|Muestra tus eventos, los añade y mueve, y te recuerda las reuniones|Zeigt deine Termine, legt sie an, verschiebt sie und erinnert an Meetings|Affiche vos événements, les ajoute, les déplace et rappelle vos réunions|აჩვენებს მოვლენებს, ამატებს, გადააქვს და შეხვედრებს შეგახსენებთ
+Shows and ticks off your to-dos|Muestra y marca tus tareas|Zeigt deine Aufgaben und hakt sie ab|Affiche et coche vos tâches|აჩვენებს და მონიშნავს საქმეებს
+Weather and rain alerts for where you are, to about one kilometre|Tiempo y avisos de lluvia donde estás, con un kilómetro de precisión|Wetter und Regenhinweise für deinen Ort, auf etwa einen Kilometer genau|Météo et alertes de pluie là où vous êtes, à un kilomètre près|ამინდი და წვიმის გაფრთხილება თქვენს ადგილას, დაახლოებით ერთი კილომეტრის სიზუსტით
+Tells you when headphones or other devices connect|Te avisa cuando se conectan auriculares u otros dispositivos|Meldet, wenn sich Kopfhörer oder andere Geräte verbinden|Vous prévient quand un casque ou un autre appareil se connecte|გატყობინებთ, როცა ყურსასმენი ან სხვა მოწყობილობა დაკავშირდება
+Follows downloads from any browser|Sigue las descargas de cualquier navegador|Verfolgt Downloads aus jedem Browser|Suit les téléchargements de tous les navigateurs|აკვირდება ჩამოტვირთვებს ნებისმიერი ბრაუზერიდან
+Records the screen and copies text from it|Graba la pantalla y copia texto de ella|Nimmt den Bildschirm auf und kopiert Text daraus|Enregistre l'écran et en copie le texte|იწერს ეკრანს და აკოპირებს მისგან ტექსტს
+The mirror, only while its page is open|El espejo, solo mientras su página está abierta|Der Spiegel, nur solange seine Seite offen ist|Le miroir, seulement quand sa page est ouverte|სარკე, მხოლოდ მისი გვერდის ღიაობისას
+Your voice in screen recordings, only if you turn that on|Tu voz en las grabaciones, solo si lo activas|Deine Stimme in Aufnahmen, nur wenn du das einschaltest|Votre voix dans les enregistrements, seulement si vous l'activez|თქვენი ხმა ჩანაწერებში, მხოლოდ თუ ჩართავთ
+Remembers what you copy, in memory only|Recuerda lo que copias, solo en memoria|Merkt sich Kopiertes, nur im Arbeitsspeicher|Se souvient de ce que vous copiez, en mémoire seulement|იმახსოვრებს კოპირებულს, მხოლოდ მეხსიერებაში
+Player|Reproductor|Player|Lecteur|დამკვრელი
+A line of your own|Una frase tuya|Eine eigene Zeile|Une phrase à vous|თქვენი წარწერა
+Names are hidden|Los nombres están ocultos|Namen sind verborgen|Les noms sont masqués|სახელები დამალულია
+Claude is working|Claude está trabajando|Claude arbeitet|Claude travaille|Claude მუშაობს
+%@ of %@|%@ de %@|%@ von %@|%@ sur %@|%@ / %@
+Click anywhere to go back|Haz clic en cualquier sitio para volver|Klicke irgendwohin, um zurückzukehren|Cliquez n'importe où pour revenir|დასაბრუნებლად დააწკაპუნეთ ნებისმიერ ადგილას
+Make player smaller|Reducir el reproductor|Player verkleinern|Réduire le lecteur|დამკვრელის დაპატარავება
+Make artwork bigger|Ampliar la carátula|Cover vergrößern|Agrandir la pochette|ყდის გადიდება
+Nothing playing|No suena nada|Nichts läuft|Rien en lecture|არაფერი უკრავს
+Shuffle|Aleatorio|Zufall|Aléatoire|არეული
+Repeat|Repetir|Wiederholen|Répéter|გამეორება
+Hide lyrics|Ocultar letra|Songtext verbergen|Masquer les paroles|ტექსტის დამალვა
+Show lyrics|Mostrar letra|Songtext zeigen|Afficher les paroles|ტექსტის ჩვენება
+Paused|En pausa|Pausiert|En pause|შეჩერებულია
+Allow volume and brightness keys…|Permitir teclas de volumen y brillo…|Lautstärke- und Helligkeitstasten erlauben…|Autoriser les touches volume et luminosité…|ხმისა და სიკაშკაშის კლავიშების დაშვება…
+Mode: %@|Modo: %@|Modus: %@|Mode : %@|რეჟიმი: %@
+Mode|Modo|Modus|Mode|რეჟიმი
+Settings|Ajustes|Einstellungen|Réglages|პარამეტრები
+Home|Inicio|Start|Accueil|მთავარი
+Converter|Conversor|Konverter|Convertisseur|გადამყვანი
+Mirror|Espejo|Spiegel|Miroir|სარკე
+New event|Nuevo evento|Neuer Termin|Nouvel événement|ახალი მოვლენა
+Untitled|Sin título|Ohne Titel|Sans titre|უსათაურო
+opennotch has no calendar access|opennotch no tiene acceso al calendario|opennotch hat keinen Kalenderzugriff|opennotch n'a pas accès au calendrier|opennotch-ს კალენდარზე წვდომა არ აქვს
+There is no calendar to add to|No hay calendario al que añadir|Kein Kalender zum Eintragen vorhanden|Aucun calendrier où ajouter|დასამატებელი კალენდარი არ არის
+That event is no longer there|Ese evento ya no existe|Diesen Termin gibt es nicht mehr|Cet événement n'existe plus|ეს მოვლენა აღარ არსებობს
+session closed|sesión cerrada|Sitzung beendet|session fermée|სესია დაიხურა
+Bluetooth device|Dispositivo Bluetooth|Bluetooth-Gerät|Appareil Bluetooth|Bluetooth მოწყობილობა
+Open|Abrir|Öffnen|Ouvrir|გახსნა
+Show|Mostrar|Zeigen|Afficher|ჩვენება
+Installed|Instalado|Installiert|Installé|დაყენებულია
+Downloading|Descargando|Lädt|Téléchargement|იტვირთება
+Installing|Instalando|Installiert|Installation|ყენდება
+Nothing is downloading|No se descarga nada|Es wird nichts geladen|Aucun téléchargement|არაფერი იტვირთება
+Downloads from any browser, Steam games and app progress show up here.|Aquí aparecen descargas de cualquier navegador, juegos de Steam y progreso de apps.|Hier erscheinen Downloads aus jedem Browser, Steam-Spiele und App-Fortschritt.|Les téléchargements de tous les navigateurs, les jeux Steam et la progression des apps s'affichent ici.|აქ ჩნდება ჩამოტვირთვები ნებისმიერი ბრაუზერიდან, Steam-ის თამაშები და აპების პროგრესი.
+Keep on shelf|Guardar en el estante|Auf der Ablage behalten|Garder sur l'étagère|თაროზე შენახვა
+Clear|Borrar|Leeren|Effacer|გასუფთავება
+Browsers and every other player|Navegadores y cualquier otro reproductor|Browser und alle anderen Player|Navigateurs et tous les autres lecteurs|ბრაუზერები და ყველა სხვა დამკვრელი
+Battery at %@|Batería al %@|Batterie bei %@|Batterie à %@|ბატარეა: %@
+Plug in now|Enchúfalo ya|Jetzt anschließen|Branchez maintenant|ახლავე შეაერთეთ
+Focus|Concentración|Fokus|Concentration|ფოკუსი
+Break|Descanso|Pause|Pause|შესვენება
+Long break|Descanso largo|Lange Pause|Longue pause|გრძელი შესვენება
+Back to focus|A concentrarse|Zurück zum Fokus|Au travail|ფოკუსზე დაბრუნება
+Image|Imagen|Bild|Image|სურათი
+Link|Enlace|Link|Lien|ბმული
+Links|Enlaces|Links|Liens|ბმულები
+Images|Imágenes|Bilder|Images|სურათები
+All|Todo|Alle|Tout|ყველა
+Choose files to send with AirDrop|Elige archivos para enviar por AirDrop|Dateien für AirDrop wählen|Choisir des fichiers à envoyer par AirDrop|აირჩიეთ AirDrop-ით გასაგზავნი ფაილები
+Choose files to keep in the notch|Elige archivos para guardar en el notch|Dateien für die Notch wählen|Choisir des fichiers à garder dans l'encoche|აირჩიეთ ნოჩში შესანახი ფაილები
+Drop the window on a layout|Suelta la ventana en un diseño|Fenster auf einer Anordnung ablegen|Déposez la fenêtre sur une disposition|ჩააგდეთ ფანჯარა განლაგებაზე
+What goes here?|¿Qué va aquí?|Was kommt hierhin?|Que mettre ici ?|აქ რა იყოს?
+Open the notch|Abrir el notch|Notch öffnen|Ouvrir l'encoche|ნოჩის გახსნა
+Calculator and converter|Calculadora y conversor|Rechner und Umrechner|Calculatrice et convertisseur|კალკულატორი და გადამყვანი
+Quick note|Nota rápida|Schnelle Notiz|Note rapide|სწრაფი შენიშვნა
+Window to the left half|Ventana a la mitad izquierda|Fenster in die linke Hälfte|Fenêtre à gauche|ფანჯარა მარცხენა ნახევარში
+Window to the right half|Ventana a la mitad derecha|Fenster in die rechte Hälfte|Fenêtre à droite|ფანჯარა მარჯვენა ნახევარში
+Window full, or top quarter|Ventana completa o cuarto superior|Fenster voll oder oberes Viertel|Fenêtre pleine ou quart supérieur|სრული ფანჯარა ან ზედა მეოთხედი
+Window back, or bottom quarter|Restaurar o cuarto inferior|Fenster zurück oder unteres Viertel|Fenêtre rétablie ou quart inférieur|ფანჯრის დაბრუნება ან ქვედა მეოთხედი
+Space|Espacio|Leertaste|Espace|Space
+Enter the address and the key first|Introduce primero la dirección y la clave|Erst Adresse und Schlüssel eingeben|Saisissez d'abord l'adresse et la clé|ჯერ მისამართი და გასაღები შეიყვანეთ
+The key was not accepted|La clave no fue aceptada|Der Schlüssel wurde abgelehnt|La clé a été refusée|გასაღები არ მიიღეს
+The server answered with %@|El servidor respondió %@|Der Server antwortete mit %@|Le serveur a répondu %@|სერვერმა უპასუხა: %@
+Sunny|Soleado|Sonnig|Ensoleillé|მზიანი
+Mostly sunny|Mayormente soleado|Meist sonnig|Plutôt ensoleillé|უმეტესად მზიანი
+Mostly clear|Mayormente despejado|Meist klar|Plutôt dégagé|უმეტესად მოწმენდილი
+Partly cloudy|Parcialmente nublado|Teils bewölkt|Partiellement nuageux|ნაწილობრივ ღრუბლიანი
+Cloudy|Nublado|Bewölkt|Nuageux|ღრუბლიანი
+Fog|Niebla|Nebel|Brouillard|ნისლი
+Drizzle|Llovizna|Nieselregen|Bruine|ჟინჟღლი
+Freezing rain|Lluvia helada|Eisregen|Pluie verglaçante|ყინულოვანი წვიმა
+Light rain|Lluvia ligera|Leichter Regen|Pluie légère|მსუბუქი წვიმა
+Rain|Lluvia|Regen|Pluie|წვიმა
+Heavy rain|Lluvia fuerte|Starkregen|Forte pluie|ძლიერი წვიმა
+Light snow|Nieve ligera|Leichter Schnee|Neige légère|მსუბუქი თოვლი
+Snow|Nieve|Schnee|Neige|თოვლი
+Heavy snow|Nevada fuerte|Starker Schneefall|Forte neige|ძლიერი თოვლი
+Showers|Chubascos|Schauer|Averses|თავსხმა
+Heavy showers|Chubascos fuertes|Starke Schauer|Fortes averses|ძლიერი თავსხმა
+Snow showers|Chubascos de nieve|Schneeschauer|Averses de neige|თოვლის თავსხმა
+Thunderstorm|Tormenta|Gewitter|Orage|ჭექა-ქუხილი
+Hail storm|Granizo|Hagelsturm|Orage de grêle|სეტყვა
+This file cannot be converted|Este archivo no se puede convertir|Diese Datei lässt sich nicht umwandeln|Ce fichier ne peut pas être converti|ეს ფაილი ვერ გადაიყვანება
+Nothing came out of the conversion|La conversión no produjo nada|Die Umwandlung ergab nichts|La conversion n'a rien produit|გადაყვანამ შედეგი არ მოიტანა
+The conversion failed|La conversión falló|Die Umwandlung ist fehlgeschlagen|La conversion a échoué|გადაყვანა ვერ მოხერხდა
+That picture could not be opened|No se pudo abrir esa imagen|Das Bild ließ sich nicht öffnen|Impossible d'ouvrir cette image|სურათი ვერ გაიხსნა
+The picture is too large|La imagen es demasiado grande|Das Bild ist zu groß|L'image est trop grande|სურათი ზედმეტად დიდია
+This Mac cannot write %@ files|Este Mac no puede crear archivos %@|Dieser Mac kann keine %@-Dateien schreiben|Ce Mac ne peut pas créer de fichiers %@|ეს Mac ვერ ქმნის %@ ფაილებს
+That PDF could not be opened|No se pudo abrir ese PDF|Das PDF ließ sich nicht öffnen|Impossible d'ouvrir ce PDF|PDF ვერ გაიხსნა
+This PDF holds pictures of text. Use Text from image instead.|Este PDF contiene imágenes de texto. Usa Texto de imagen.|Dieses PDF enthält nur Bilder von Text. Nimm stattdessen Text aus Bild.|Ce PDF contient des images de texte. Utilisez Texte d'une image.|ეს PDF ტექსტის სურათებს შეიცავს. გამოიყენეთ „ტექსტი სურათიდან“.
+That document could not be opened|No se pudo abrir ese documento|Das Dokument ließ sich nicht öffnen|Impossible d'ouvrir ce document|დოკუმენტი ვერ გაიხსნა
+This one needs ffmpeg, which is not installed|Esto necesita ffmpeg, que no está instalado|Dafür wird ffmpeg benötigt, das nicht installiert ist|Il faut ffmpeg, qui n'est pas installé|ამას ffmpeg სჭირდება, რომელიც დაყენებული არ არის
+This video has no sound|Este vídeo no tiene sonido|Dieses Video hat keinen Ton|Cette vidéo n'a pas de son|ამ ვიდეოს ხმა არ აქვს
+The file is empty|El archivo está vacío|Die Datei ist leer|Le fichier est vide|ფაილი ცარიელია
+Only lists can become CSV|Solo las listas pueden ser CSV|Nur Listen können CSV werden|Seules les listes peuvent devenir CSV|CSV მხოლოდ სიისგან მიიღება
+New note|Nota nueva|Neue Notiz|Nouvelle note|ახალი შენიშვნა
+That is not a picture|Eso no es una imagen|Das ist kein Bild|Ce n'est pas une image|ეს სურათი არ არის
+No text found|No se encontró texto|Kein Text gefunden|Aucun texte trouvé|ტექსტი ვერ მოიძებნა
+The recording could not be saved|No se pudo guardar la grabación|Die Aufnahme ließ sich nicht sichern|L'enregistrement n'a pas pu être sauvegardé|ჩანაწერის შენახვა ვერ მოხერხდა
+Allow screen recording for opennotch first|Permite primero la grabación de pantalla a opennotch|Erlaube opennotch erst die Bildschirmaufnahme|Autorisez d'abord l'enregistrement d'écran pour opennotch|ჯერ ეკრანის ჩაწერის ნება დართეთ opennotch-ს
+Dark mode|Modo oscuro|Dunkelmodus|Mode sombre|მუქი რეჟიმი
+Wi-Fi|Wi-Fi|WLAN|Wi-Fi|Wi-Fi
+Mute microphone|Silenciar micrófono|Mikrofon stumm|Couper le micro|მიკროფონის გამორთვა
+Hide desktop icons|Ocultar iconos del escritorio|Schreibtischsymbole ausblenden|Masquer les icônes du bureau|დესკტოპის ხატულების დამალვა
+Screen saver|Salvapantallas|Bildschirmschoner|Économiseur d'écran|ეკრანმზოგი
+Screen off|Apagar pantalla|Bildschirm aus|Éteindre l'écran|ეკრანის გამორთვა
+Lock|Bloquear|Sperren|Verrouiller|ჩაკეტვა
+Sessions|Sesiones|Sitzungen|Sessions|სესიები
+No Claude Code session is open|No hay ninguna sesión de Claude Code abierta|Keine Claude-Code-Sitzung offen|Aucune session Claude Code ouverte|Claude Code-ის სესია ღია არ არის
+Start a session and follow it here|Inicia una sesión y síguela aquí|Starte eine Sitzung und verfolge sie hier|Lancez une session et suivez-la ici|დაიწყეთ სესია და აქ ადევნეთ თვალი
+Open Claude|Abrir Claude|Claude öffnen|Ouvrir Claude|Claude-ის გახსნა
+Usage limits|Límites de uso|Nutzungslimits|Limites d'utilisation|გამოყენების ლიმიტები
+Sign in to Claude Code once to see how much of your plan is used.|Inicia sesión una vez en Claude Code para ver cuánto de tu plan has usado.|Melde dich einmal bei Claude Code an, um deinen Verbrauch zu sehen.|Connectez-vous une fois à Claude Code pour voir l'usage de votre forfait.|ერთხელ შედით Claude Code-ში, რომ ნახოთ გეგმის ხარჯი.
+Claude did not report limits. opennotch tries again later.|Claude no informó de los límites. opennotch lo intentará más tarde.|Claude hat keine Limits gemeldet. opennotch versucht es später erneut.|Claude n'a pas indiqué de limites. opennotch réessaiera plus tard.|Claude-მა ლიმიტები არ აჩვენა. opennotch მოგვიანებით ისევ სცდის.
+Working|Trabajando|Arbeitet|Au travail|მუშაობს
+Needs you|Te necesita|Braucht dich|A besoin de vous|სჭირდებით
+Activity|Actividad|Aktivität|Activité|აქტივობა
+Last reply|Última respuesta|Letzte Antwort|Dernière réponse|ბოლო პასუხი
+Let opennotch see what you copy|Deja que opennotch vea lo que copias|Lass opennotch sehen, was du kopierst|Laissez opennotch voir ce que vous copiez|დართეთ opennotch-ს კოპირებულის ნახვის ნება
+macOS asks first. In the list that opens, set opennotch to Allow. Copies stay in memory and are never saved.|macOS pregunta primero. En la lista que se abre, pon opennotch en Permitir. Las copias quedan en memoria y no se guardan.|macOS fragt zuerst. Stelle opennotch in der Liste auf Erlauben. Kopien bleiben im Arbeitsspeicher und werden nie gesichert.|macOS demande d'abord. Dans la liste, réglez opennotch sur Autoriser. Les copies restent en mémoire et ne sont jamais enregistrées.|macOS ჯერ გკითხავთ. გახსნილ სიაში opennotch-ს დაუშვით. ასლები მეხსიერებაში რჩება და არ ინახება.
+Clipboard history is paused|El historial está en pausa|Der Verlauf ist angehalten|L'historique est en pause|ბუფერის ისტორია შეჩერებულია
+Nothing copied yet|Aún no has copiado nada|Noch nichts kopiert|Rien de copié pour l'instant|ჯერ არაფერი დაგიკოპირებიათ
+Turn it on to keep what you copy|Actívalo para guardar lo que copias|Schalte ihn ein, um Kopiertes zu behalten|Activez-le pour garder ce que vous copiez|ჩართეთ კოპირებულის შესანახად
+Text, links, images and files you copy show up here|Aquí aparecen textos, enlaces, imágenes y archivos que copies|Kopierte Texte, Links, Bilder und Dateien erscheinen hier|Textes, liens, images et fichiers copiés s'affichent ici|აქ ჩნდება კოპირებული ტექსტი, ბმულები, სურათები და ფაილები
+Turn on|Activar|Einschalten|Activer|ჩართვა
+Search|Buscar|Suchen|Rechercher|ძებნა
+Nothing found|No se encontró nada|Nichts gefunden|Rien trouvé|ვერაფერი მოიძებნა
+Click to copy again|Haz clic para copiar de nuevo|Klicken, um erneut zu kopieren|Cliquez pour recopier|დააწკაპუნეთ ხელახლა კოპირებისთვის
+Resume|Reanudar|Fortsetzen|Reprendre|გაგრძელება
+Pause|Pausar|Pause|Pause|პაუზა
+Copied|Copiado|Kopiert|Copié|დაკოპირდა
+Unpin|Desfijar|Lösen|Détacher|მოხსნა
+Pin|Fijar|Anheften|Épingler|მიმაგრება
+Copy as plain text|Copiar como texto sin formato|Als reinen Text kopieren|Copier en texte brut|უბრალო ტექსტად კოპირება
+Ignore %@ from now on|Ignorar %@ a partir de ahora|%@ ab jetzt ignorieren|Ignorer %@ désormais|%@ აღარ გაითვალისწინო
+Drop files to convert|Suelta archivos para convertir|Dateien zum Umwandeln ablegen|Déposez des fichiers à convertir|ჩააგდეთ გადასაყვანი ფაილები
+Pictures, documents, sound, video, data and archives|Imágenes, documentos, sonido, vídeo, datos y archivos comprimidos|Bilder, Dokumente, Ton, Video, Daten und Archive|Images, documents, sons, vidéos, données et archives|სურათები, დოკუმენტები, ხმა, ვიდეო, მონაცემები და არქივები
+Choose files…|Elegir archivos…|Dateien wählen…|Choisir des fichiers…|ფაილების არჩევა…
+%@ files|%@ archivos|%@ Dateien|%@ fichiers|%@ ფაილი
+There is nothing sensible to turn this into|No hay nada útil en que convertir esto|Dafür gibt es kein sinnvolles Zielformat|Aucune conversion utile pour ce fichier|ამის გადასაყვანად შესაფერისი ფორმატი არ არის
+Turn into|Convertir en|Umwandeln in|Convertir en|გადაყვანა ფორმატში
+Other files|Otros archivos|Andere Dateien|Autres fichiers|სხვა ფაილები
+Unpack|Descomprimir|Entpacken|Décompresser|ამოღება
+Nothing on the home page|No hay nada en la página de inicio|Die Startseite ist leer|Rien sur la page d'accueil|მთავარ გვერდზე არაფერია
+Add blocks in Settings, under Layout.|Añade bloques en Ajustes, en Páginas e inicio.|Füge Blöcke in den Einstellungen unter Seiten und Startseite hinzu.|Ajoutez des blocs dans Réglages, Pages et accueil.|დაამატეთ ბლოკები პარამეტრებში, „გვერდები და მთავარი“.
+Today|Hoy|Heute|Aujourd'hui|დღეს
+Calendar access is off|Sin acceso al calendario|Kalenderzugriff ist aus|Accès au calendrier désactivé|კალენდარზე წვდომა გამორთულია
+Calendar is not connected|Calendario sin conectar|Kalender nicht verbunden|Calendrier non connecté|კალენდარი დაკავშირებული არ არის
+Nothing else today|Nada más por hoy|Heute nichts mehr|Rien d'autre aujourd'hui|დღეს სხვა არაფერია
+Start|Iniciar|Start|Démarrer|დაწყება
+Done|Listo|Fertig|Terminé|მზადაა
+All done|Todo hecho|Alles erledigt|Tout est fait|ყველაფერი შესრულებულია
+Drag one here from anywhere|Arrastra uno aquí desde cualquier sitio|Ziehe eine von irgendwo hierher|Glissez-en un ici depuis n'importe où|გადმოათრიეთ აქ საიდანაც გინდათ
+Write something…|Escribe algo…|Schreib etwas…|Écrivez quelque chose…|დაწერეთ რამე…
+Memory|Memoria|Speicher|Mémoire|მეხსიერება
+Storage|Almacenamiento|Speicherplatz|Stockage|საცავი
+No battery|Sin batería|Keine Batterie|Pas de batterie|ბატარეა არ არის
+No session is open|No hay sesiones abiertas|Keine Sitzung offen|Aucune session ouverte|სესია ღია არ არის
+Nothing is running|No hay nada en marcha|Nichts läuft|Rien ne tourne|არაფერი მუშაობს
+No camera found|No se encontró cámara|Keine Kamera gefunden|Aucune caméra trouvée|კამერა ვერ მოიძებნა
+Connect a camera and open this page again.|Conecta una cámara y vuelve a abrir esta página.|Schließe eine Kamera an und öffne die Seite erneut.|Connectez une caméra et rouvrez cette page.|შეაერთეთ კამერა და გვერდი თავიდან გახსენით.
+Flip|Voltear|Spiegeln|Inverser|არეკვლა
+See yourself before a call|Mírate antes de una llamada|Sieh dich vor einem Anruf|Voyez-vous avant un appel|ნახეთ საკუთარი თავი ზარამდე
+The camera is on only while this page is open. Nothing is recorded.|La cámara solo está encendida con esta página abierta. No se graba nada.|Die Kamera ist nur an, solange diese Seite offen ist. Nichts wird aufgenommen.|La caméra n'est active que sur cette page. Rien n'est enregistré.|კამერა მხოლოდ ამ გვერდის ღიაობისას მუშაობს. არაფერი იწერება.
+Allow camera…|Permitir cámara…|Kamera erlauben…|Autoriser la caméra…|კამერის დაშვება…
+Previous song|Canción anterior|Voriger Song|Titre précédent|წინა სიმღერა
+Next song|Canción siguiente|Nächster Song|Titre suivant|შემდეგი სიმღერა
+Play|Reproducir|Abspielen|Lire|დაკვრა
+Position|Posición|Position|Position|პოზიცია
+Finding lyrics|Buscando la letra|Songtext wird gesucht|Recherche des paroles|ტექსტის ძებნა
+No lyrics for this song|No hay letra para esta canción|Kein Songtext zu diesem Song|Pas de paroles pour ce titre|ამ სიმღერის ტექსტი არ არის
+Instrumental|Instrumental|Instrumental|Instrumental|ინსტრუმენტული
+Couldn’t load lyrics|No se pudo cargar la letra|Songtext konnte nicht geladen werden|Impossible de charger les paroles|ტექსტი ვერ ჩაიტვირთა
+Try again|Reintentar|Erneut versuchen|Réessayer|თავიდან ცდა
+Instrumental break|Pausa instrumental|Instrumentalteil|Passage instrumental|ინსტრუმენტული მონაკვეთი
+Plays from this line|Reproduce desde esta línea|Spielt ab dieser Zeile|Lit à partir de cette ligne|ამ სტრიქონიდან დაუკრავს
+%@ access is off|El acceso a %@ está desactivado|Zugriff auf %@ ist aus|L'accès à %@ est désactivé|%@: წვდომა გამორთულია
+Turn it on for opennotch in Automation settings.|Actívalo para opennotch en los ajustes de Automatización.|Schalte ihn für opennotch unter Automation ein.|Activez-le pour opennotch dans les réglages Automatisation.|ჩართეთ opennotch-ისთვის Automation-ის პარამეტრებში.
+Play something in any app or browser and it shows up here.|Reproduce algo en cualquier app o navegador y aparecerá aquí.|Spiele etwas in einer App oder im Browser ab, dann erscheint es hier.|Lancez une lecture dans une app ou un navigateur et elle s'affiche ici.|ჩართეთ რამე ნებისმიერ აპში ან ბრაუზერში და აქ გამოჩნდება.
+Open player|Abrir reproductor|Player öffnen|Ouvrir le lecteur|დამკვრელის გახსნა
+Open music|Abrir música|Musik öffnen|Ouvrir la musique|მუსიკის გახსნა
+is looking around|mira a su alrededor|schaut sich um|regarde autour de lui|მიმოიხედავს
+is asleep|está durmiendo|schläft|dort|სძინავს
+is dancing|está bailando|tanzt|danse|ცეკვავს
+is sweating. The Mac is busy|está sudando. El Mac está ocupado|schwitzt. Der Mac ist beschäftigt|transpire. Le Mac est occupé|ოფლიანობს. Mac დაკავებულია
+is worried. The battery is nearly empty|está preocupado. Casi no queda batería|macht sich Sorgen. Die Batterie ist fast leer|s'inquiète. La batterie est presque vide|ღელავს. ბატარეა თითქმის დაცარიელდა
+enjoys the charge|disfruta de la carga|genießt den Strom|savoure la charge|დამუხტვით ტკბება
+is proud of you|está orgulloso de ti|ist stolz auf dich|est fier de vous|თქვენით ამაყობს
+likes that|le gusta|mag das|aime ça|მოსწონს
+See your calendar here|Mira aquí tu calendario|Dein Kalender an diesem Ort|Voyez votre calendrier ici|ნახეთ აქ თქვენი კალენდარი
+Turn on full access for opennotch, then reopen it.|Activa el acceso completo para opennotch y ábrelo de nuevo.|Schalte vollen Zugriff für opennotch ein und öffne es neu.|Activez l'accès complet pour opennotch, puis rouvrez-le.|ჩართეთ სრული წვდომა opennotch-ისთვის და თავიდან გახსენით.
+opennotch reads your events and lets you add, move and delete them.|opennotch lee tus eventos y te deja añadirlos, moverlos y eliminarlos.|opennotch liest deine Termine und lässt dich welche anlegen, verschieben und löschen.|opennotch lit vos événements et permet de les ajouter, déplacer et supprimer.|opennotch კითხულობს მოვლენებს და შეგიძლიათ დაამატოთ, გადაიტანოთ და წაშალოთ.
+Open System Settings|Abrir Ajustes del Sistema|Systemeinstellungen öffnen|Ouvrir Réglages Système|სისტემის პარამეტრების გახსნა
+Connect Calendar|Conectar calendario|Kalender verbinden|Connecter le calendrier|კალენდრის დაკავშირება
+1 event|1 evento|1 Termin|1 événement|1 მოვლენა
+%@ events|%@ eventos|%@ Termine|%@ événements|%@ მოვლენა
+No events|Sin eventos|Keine Termine|Aucun événement|მოვლენები არ არის
+All day|Todo el día|Ganztägig|Toute la journée|მთელი დღე
+all day|todo el día|ganztägig|toute la journée|მთელი დღე
+This event can only be changed by its owner|Solo su dueño puede cambiar este evento|Nur der Besitzer kann diesen Termin ändern|Seul son propriétaire peut modifier cet événement|ამ მოვლენას მხოლოდ მფლობელი ცვლის
+Move|Mover|Verschieben|Déplacer|გადატანა
+Delete only this one?|¿Eliminar solo este?|Nur diesen löschen?|Supprimer seulement celui-ci ?|მხოლოდ ეს წაიშალოს?
+Delete this event?|¿Eliminar este evento?|Diesen Termin löschen?|Supprimer cet événement ?|წაიშალოს მოვლენა?
+Keep|Conservar|Behalten|Garder|დატოვება
+Title|Título|Titel|Titre|სათაური
+Starts|Empieza|Beginnt|Début|იწყება
+Ends|Termina|Endet|Fin|მთავრდება
+Save|Guardar|Sichern|Enregistrer|შენახვა
+Pick a day on the left. Only this one moves.|Elige un día a la izquierda. Solo se mueve este.|Wähle links einen Tag. Nur dieser wird verschoben.|Choisissez un jour à gauche. Seul celui-ci bouge.|აირჩიეთ დღე მარცხნივ. მხოლოდ ეს გადავა.
+Pick a day on the left|Elige un día a la izquierda|Wähle links einen Tag|Choisissez un jour à gauche|აირჩიეთ დღე მარცხნივ
+New time|Nueva hora|Neue Zeit|Nouvelle heure|ახალი დრო
+Move here|Mover aquí|Hierher verschieben|Déplacer ici|აქ გადატანა
+Add an event|Añadir un evento|Termin hinzufügen|Ajouter un événement|მოვლენის დამატება
+Add event|Añadir evento|Termin hinzufügen|Ajouter l'événement|მოვლენის დამატება
+Give it a title|Ponle un título|Gib ihm einen Titel|Donnez-lui un titre|მიანიჭეთ სათაური
+Go to today|Ir a hoy|Zu heute|Aller à aujourd'hui|დღევანდელზე გადასვლა
+Previous month|Mes anterior|Voriger Monat|Mois précédent|წინა თვე
+Next month|Mes siguiente|Nächster Monat|Mois suivant|შემდეგი თვე
+Start Timer|Iniciar|Timer starten|Démarrer|ტაიმერის ჩართვა
++5 min|+5 min|+5 Min.|+5 min|+5 წთ
+%@ today|%@ hoy|%@ heute|%@ aujourd'hui|დღეს: %@
+Start focus|Concentrarse|Fokus starten|Se concentrer|ფოკუსის დაწყება
+Round %@|Ronda %@|Runde %@|Tour %@|რაუნდი %@
+Stop|Parar|Stopp|Arrêter|შეჩერება
+Timer length|Duración|Timer-Länge|Durée du minuteur|ტაიმერის ხანგრძლივობა
+Tomorrow|Mañana|Morgen|Demain|ხვალ
+Yesterday|Ayer|Gestern|Hier|გუშინ
+Show in Finder|Mostrar en Finder|Im Finder zeigen|Afficher dans le Finder|Finder-ში ჩვენება
+Remove from the notch|Quitar del notch|Aus der Notch entfernen|Retirer de l'encoche|ნოჩიდან ამოღება
+Drop to keep it|Suelta para guardarlo|Ablegen zum Behalten|Déposer pour garder|ჩააგდეთ შესანახად
+It stays until you remove it|Se queda hasta que lo quites|Bleibt, bis du es entfernst|Il reste jusqu'à ce que vous le retiriez|დარჩება, სანამ არ ამოიღებთ
+%@ already here|%@ ya aquí|%@ schon hier|%@ déjà ici|უკვე აქაა: %@
+Send it right away|Enviarlo ahora mismo|Sofort senden|L'envoyer tout de suite|მაშინვე გაგზავნა
+To any device nearby|A cualquier dispositivo cercano|An jedes Gerät in der Nähe|Vers tout appareil proche|ახლომდებარე მოწყობილობაზე
+Drop files here to send them|Suelta archivos aquí para enviarlos|Dateien zum Senden hier ablegen|Déposez des fichiers ici pour les envoyer|გასაგზავნად ფაილები აქ ჩააგდეთ
+Choose files to send…|Elegir archivos para enviar…|Dateien zum Senden wählen…|Choisir des fichiers à envoyer…|გასაგზავნი ფაილების არჩევა…
+Send all (%@)|Enviar todo (%@)|Alle senden (%@)|Tout envoyer (%@)|ყველას გაგზავნა (%@)
+Send selected (%@)|Enviar selección (%@)|Auswahl senden (%@)|Envoyer la sélection (%@)|მონიშნულის გაგზავნა (%@)
+Send with LocalSend|Enviar con LocalSend|Mit LocalSend senden|Envoyer avec LocalSend|LocalSend-ით გაგზავნა
+Saving…|Guardando…|Wird gesichert…|Enregistrement…|ინახება…
+No files yet|Aún no hay archivos|Noch keine Dateien|Pas encore de fichiers|ფაილები ჯერ არ არის
+Add files…|Añadir archivos…|Dateien hinzufügen…|Ajouter des fichiers…|ფაილების დამატება…
+Remove %@? Originals stay.|¿Quitar %@? Los originales se quedan.|%@ entfernen? Originale bleiben.|Retirer %@ ? Les originaux restent.|ამოვიღოთ %@? ორიგინალები რჩება.
+%@ on the shelf|%@ en el estante|%@ auf der Ablage|%@ sur l'étagère|თაროზე: %@
+Clear all|Quitar todo|Alle entfernen|Tout retirer|ყველას ამოღება
+opennotch can't find this file. It may have been deleted, or its disk is not connected.|opennotch no encuentra este archivo. Quizá se eliminó o su disco no está conectado.|opennotch findet diese Datei nicht. Vielleicht wurde sie gelöscht oder ihr Laufwerk ist nicht verbunden.|opennotch ne trouve pas ce fichier. Il a peut-être été supprimé ou son disque n'est pas connecté.|opennotch ვერ პოულობს ფაილს. შესაძლოა წაიშალა ან მისი დისკი შეერთებული არ არის.
+Calculator|Calculadora|Rechner|Calculatrice|კალკულატორი
+Currency|Moneda|Währung|Devises|ვალუტა
+Translate|Traducir|Übersetzen|Traduire|თარგმნა
+Colours|Colores|Farben|Couleurs|ფერები
+Text from image|Texto de imagen|Text aus Bild|Texte d'une image|ტექსტი სურათიდან
+Record screen|Grabar pantalla|Bildschirm aufnehmen|Enregistrer l'écran|ეკრანის ჩაწერა
+12*(3+4)  or  20 usd in eur|12*(3+4)  o  20 usd in eur|12*(3+4)  oder  20 usd in eur|12*(3+4)  ou  20 usd in eur|12*(3+4)  ან  20 usd in eur
+Calculation|Cálculo|Rechnung|Calcul|გამოთვლა
+Return copies the answer|Intro copia el resultado|Eingabetaste kopiert das Ergebnis|Entrée copie le résultat|Return აკოპირებს პასუხს
+Swap|Intercambiar|Tauschen|Échanger|გაცვლა
+Offline. Rates from %@|Sin conexión. Cambios del %@|Offline. Kurse von %@|Hors ligne. Taux du %@|კავშირი არ არის. კურსი: %@
+Rates from %@|Cambios del %@|Kurse von %@|Taux du %@|კურსი: %@
+Getting rates…|Obteniendo cambios…|Kurse werden geladen…|Chargement des taux…|კურსი იტვირთება…
+No rates yet. Connect to the internet once.|Aún no hay cambios. Conéctate a internet una vez.|Noch keine Kurse. Gehe einmal ins Internet.|Pas encore de taux. Connectez-vous une fois à Internet.|კურსი ჯერ არ არის. ერთხელ დაუკავშირდით ინტერნეტს.
+Translated on this Mac. Nothing is sent anywhere.|Traducido en este Mac. No se envía nada.|Auf diesem Mac übersetzt. Nichts wird gesendet.|Traduit sur ce Mac. Rien n'est envoyé.|ითარგმნება ამ Mac-ზე. არსად არაფერი იგზავნება.
+These languages could not be translated: %@|No se pudo traducir entre estos idiomas: %@|Diese Sprachen ließen sich nicht übersetzen: %@|Ces langues n'ont pas pu être traduites : %@|ეს ენები ვერ ითარგმნა: %@
+Pick a colour|Elegir un color|Farbe aufnehmen|Prélever une couleur|ფერის არჩევა
+Colours you pick are copied and kept here|Los colores elegidos se copian y se guardan aquí|Aufgenommene Farben werden kopiert und bleiben hier|Les couleurs prélevées sont copiées et gardées ici|არჩეული ფერები კოპირდება და აქ ინახება
+Select on screen|Seleccionar en pantalla|Am Bildschirm auswählen|Sélectionner à l'écran|ეკრანზე მონიშვნა
+Paste image|Pegar imagen|Bild einsetzen|Coller une image|სურათის ჩასმა
+Drop a picture here. Its words are read on this Mac and copied.|Suelta una imagen aquí. Sus palabras se leen en este Mac y se copian.|Lege ein Bild hier ab. Sein Text wird auf diesem Mac gelesen und kopiert.|Déposez une image ici. Son texte est lu sur ce Mac et copié.|ჩააგდეთ აქ სურათი. ტექსტი ამ Mac-ზე იკითხება და კოპირდება.
+Whole screen|Pantalla completa|Ganzer Bildschirm|Tout l'écran|მთელი ეკრანი
+Choose an area|Elegir una zona|Bereich wählen|Choisir une zone|არეალის არჩევა
+Videos are saved in Movies and put on the shelf.|Los vídeos se guardan en Películas y en el estante.|Videos landen in Filme und auf der Ablage.|Les vidéos vont dans Vidéos et sur l'étagère.|ვიდეოები ინახება Movies-ში და თაროზე ჩნდება.
+Undo delete|Deshacer eliminación|Löschen rückgängig|Annuler la suppression|წაშლის გაუქმება
+Send to Obsidian|Enviar a Obsidian|An Obsidian senden|Envoyer vers Obsidian|Obsidian-ში გაგზავნა
+Saved in %@|Guardado en %@|Gesichert in %@|Enregistré dans %@|შენახულია: %@
+To-dos use Apple Reminders|Las tareas usan Recordatorios de Apple|Aufgaben nutzen Apple Erinnerungen|Les tâches utilisent Rappels d'Apple|საქმეები Apple Reminders-ს იყენებს
+Allow access and today's reminders show up here.|Permite el acceso y aquí verás los recordatorios de hoy.|Erlaube den Zugriff, dann erscheinen hier die heutigen Erinnerungen.|Autorisez l'accès et les rappels du jour s'affichent ici.|დართეთ ნება და დღევანდელი შეხსენებები აქ გამოჩნდება.
+Buy milk tomorrow 5pm|Buy milk tomorrow 5pm|Buy milk tomorrow 5pm|Buy milk tomorrow 5pm|Buy milk tomorrow 5pm
+Nothing is due today.|No hay nada para hoy.|Heute ist nichts fällig.|Rien pour aujourd'hui.|დღეს არაფერია.
+Remove %@|Quitar %@|%@ entfernen|Retirer %@|%@: წაშლა
+No apps yet|Aún no hay apps|Noch keine Apps|Pas encore d'apps|აპები ჯერ არ არის
+Add your favourite apps, files and folders, or drop them here.|Añade tus apps, archivos y carpetas favoritos, o suéltalos aquí.|Füge Lieblings-Apps, Dateien und Ordner hinzu oder lege sie hier ab.|Ajoutez vos apps, fichiers et dossiers favoris, ou déposez-les ici.|დაამატეთ საყვარელი აპები, ფაილები და საქაღალდეები ან აქ ჩააგდეთ.
+Drag to reorder|Arrastra para reordenar|Zum Umordnen ziehen|Glissez pour réordonner|გადაათრიეთ დასალაგებლად
+Add…|Añadir…|Hinzufügen…|Ajouter…|დამატება…
+Always|Siempre|Immer|Toujours|ყოველთვის
+Let it sleep again|Dejar que duerma|Wieder schlafen lassen|Le laisser dormir|ძილის დაშვება
+Until|Hasta|Bis|Jusqu'à|-მდე
+Sound output|Salida de sonido|Tonausgabe|Sortie audio|ხმის გამოსავალი
+%@ free|%@ libres|%@ frei|%@ libres|თავისუფალია %@
+Download|Descarga|Download|Réception|ჩამოტვირთვა
+Upload|Subida|Upload|Envoi|ატვირთვა
+Battery health|Salud de la batería|Batteriezustand|État de la batterie|ბატარეის მდგომარეობა
+%@ cycles|%@ ciclos|%@ Zyklen|%@ cycles|%@ ციკლი
+Running for|Encendido desde hace|Läuft seit|Allumé depuis|ჩართულია
+Location is off|Ubicación desactivada|Standort ist aus|Position désactivée|მდებარეობა გამორთულია
+Open Location Services in System Settings|Abrir Localización en Ajustes del Sistema|Ortungsdienste in den Systemeinstellungen öffnen|Ouvrir Service de localisation dans Réglages Système|მდებარეობის სერვისების გახსნა
+No weather yet|Aún no hay tiempo|Noch kein Wetter|Pas encore de météo|ამინდი ჯერ არ არის
+My location|Mi ubicación|Mein Standort|Ma position|ჩემი მდებარეობა
+H %@  L %@|Máx. %@  Mín. %@|H %@  T %@|Max %@  Min %@|მაქს. %@  მინ. %@
+Timer, %@ left|Temporizador, quedan %@|Timer, noch %@|Minuteur, %@ restantes|ტაიმერი, დარჩა %@
+%@ tokens in context|%@ tokens en contexto|%@ Tokens im Kontext|%@ jetons en contexte|%@ ტოკენი კონტექსტში
+Remove %@ files from the notch|Quitar %@ archivos del notch|%@ Dateien aus der Notch entfernen|Retirer %@ fichiers de l'encoche|%@ ფაილის ამოღება ნოჩიდან
+Like|Me gusta|Gefällt mir|J'aime|მოწონება
+Suggest less|Sugerir menos|Weniger vorschlagen|Suggérer moins|ნაკლებად შემომთავაზე
+Back 15 seconds|Retroceder 15 segundos|15 Sekunden zurück|Reculer de 15 secondes|15 წამით უკან
+Forward 15 seconds|Avanzar 15 segundos|15 Sekunden vor|Avancer de 15 secondes|15 წამით წინ
+Volume of the player|Volumen del reproductor|Lautstärke des Players|Volume du lecteur|დამკვრელის ხმა
+Copy link to the song|Copiar enlace de la canción|Link zum Song kopieren|Copier le lien du titre|სიმღერის ბმულის კოპირება
+Show in the player|Mostrar en el reproductor|Im Player zeigen|Afficher dans le lecteur|დამკვრელში ჩვენება
+Connect Spotify to like songs|Conecta Spotify para marcar canciones|Spotify verbinden, um Songs zu liken|Connectez Spotify pour aimer des titres|დააკავშირეთ Spotify სიმღერების მოსაწონებლად
+Remove from Liked Songs|Quitar de Canciones que te gustan|Aus Lieblingssongs entfernen|Retirer des Titres likés|მოწონებული სიმღერებიდან ამოღება
+Add to Liked Songs|Añadir a Canciones que te gustan|Zu Lieblingssongs hinzufügen|Ajouter aux Titres likés|მოწონებულ სიმღერებში დამატება
+Remove from favourites|Quitar de favoritos|Aus Favoriten entfernen|Retirer des favoris|რჩეულებიდან ამოღება
+Add to favourites|Añadir a favoritos|Zu Favoriten hinzufügen|Ajouter aux favoris|რჩეულებში დამატება
+This song is not from Spotify's catalogue|Esta canción no es del catálogo de Spotify|Dieser Song ist nicht aus Spotifys Katalog|Ce titre ne vient pas du catalogue Spotify|ეს სიმღერა Spotify-ის კატალოგიდან არ არის
+Apple Music did not accept that|Apple Music no lo aceptó|Apple Music hat das nicht angenommen|Apple Music a refusé|Apple Music-მა ეს არ მიიღო
+Jellyfin did not accept that|Jellyfin no lo aceptó|Jellyfin hat das nicht angenommen|Jellyfin a refusé|Jellyfin-მა ეს არ მიიღო
+Spotify Liked Songs|Canciones que te gustan de Spotify|Spotify-Lieblingssongs|Titres likés Spotify|Spotify-ის მოწონებული სიმღერები
+Buttons under the player|Botones bajo el reproductor|Tasten unter dem Player|Boutons sous le lecteur|ღილაკები დამკვრელის ქვეშ
+Connected. The heart adds songs to Liked Songs.|Conectado. El corazón añade canciones a tus favoritas.|Verbunden. Das Herz fügt Songs zu den Lieblingssongs hinzu.|Connecté. Le cœur ajoute aux Titres likés.|დაკავშირებულია. გული სიმღერას მოწონებულებში ამატებს.
+Disconnect|Desconectar|Trennen|Déconnecter|გათიშვა
+Spotify lets other apps like songs only through your account, and it needs Premium. Do this once:|Spotify solo permite marcar canciones a través de tu cuenta, y requiere Premium. Haz esto una vez:|Spotify lässt andere Apps nur über dein Konto Songs liken und verlangt Premium. Einmalig nötig:|Spotify n'autorise les autres apps à aimer des titres que via votre compte, avec Premium. À faire une fois :|Spotify სხვა აპებს სიმღერის მოწონებას მხოლოდ თქვენი ანგარიშით აძლევს და Premium სჭირდება. გააკეთეთ ერთხელ:
+1. Create an app on Spotify's developer page and choose Web API.|1. Crea una app en la página de desarrolladores de Spotify y elige Web API.|1. Erstelle auf Spotifys Entwicklerseite eine App und wähle Web API.|1. Créez une app sur la page développeur de Spotify et choisissez Web API.|1. შექმენით აპი Spotify-ის დეველოპერის გვერდზე და აირჩიეთ Web API.
+Open page|Abrir página|Seite öffnen|Ouvrir la page|გვერდის გახსნა
+2. Enter this as its Redirect URI:|2. Pon esto como Redirect URI:|2. Trage dies als Redirect URI ein:|2. Indiquez ceci comme Redirect URI :|2. Redirect URI-ში ჩაწერეთ:
+3. Paste its Client ID|3. Pega su Client ID|3. Füge die Client ID ein|3. Collez son Client ID|3. ჩასვით Client ID
+Connect Spotify|Conectar Spotify|Spotify verbinden|Connecter Spotify|Spotify-ის დაკავშირება
+Waiting for your answer in the browser…|Esperando tu respuesta en el navegador…|Warte auf deine Antwort im Browser…|En attente de votre réponse dans le navigateur…|ველოდებით თქვენს პასუხს ბრაუზერში…
+That is not a client ID. It has 32 letters and digits.|Eso no es un Client ID. Tiene 32 letras y cifras.|Das ist keine Client ID. Sie hat 32 Buchstaben und Ziffern.|Ce n'est pas un Client ID. Il a 32 lettres et chiffres.|ეს Client ID არ არის. მას 32 ასო და ციფრი აქვს.
+Spotify was not connected|Spotify no se conectó|Spotify wurde nicht verbunden|Spotify n'a pas été connecté|Spotify ვერ დაკავშირდა
+Spotify asks you to connect again|Spotify pide conectar de nuevo|Spotify möchte erneut verbunden werden|Spotify demande de se reconnecter|Spotify ხელახლა დაკავშირებას ითხოვს
+Spotify could not be reached|No se pudo contactar con Spotify|Spotify war nicht erreichbar|Spotify est injoignable|Spotify-სთან კავშირი ვერ მოხერხდა
+Spotify refused. It needs Premium for this.|Spotify lo rechazó. Requiere Premium.|Spotify hat abgelehnt. Dafür ist Premium nötig.|Spotify a refusé. Premium est requis.|Spotify-მ უარყო. ამას Premium სჭირდება.
+Spotify asks to wait a moment|Spotify pide esperar un momento|Spotify bittet um einen Moment Geduld|Spotify demande de patienter|Spotify ცოტა ხნით მოცდას ითხოვს
+Copy|Copiar|Kopieren|Copier|კოპირება
+Claude Code|Claude Code|Claude Code|Claude Code|Claude Code
+Waiting for you|Esperando tu respuesta|Wartet auf dich|En attente de vous|გელოდებათ
+macOS turns this on after a restart of opennotch|macOS lo activa al reiniciar opennotch|macOS aktiviert dies nach einem Neustart von opennotch|macOS l’active après un redémarrage d’opennotch|macOS ამას opennotch-ის გადატვირთვის შემდეგ ჩართავს
+Some of these start working after a restart. Setup continues where you left it.|Algunos empiezan a funcionar tras reiniciar. La configuración sigue donde la dejaste.|Einige davon funktionieren erst nach einem Neustart. Die Einrichtung geht dort weiter, wo du warst.|Certaines fonctionnent après un redémarrage. La configuration reprend où vous étiez.|ზოგი გადატვირთვის შემდეგ ამუშავდება. დაყენება იქიდან გაგრძელდება, სადაც შეჩერდით.

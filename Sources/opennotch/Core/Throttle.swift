@@ -1,0 +1,16 @@
+import Foundation
+
+/// Runs work at once, then at most once per gap, and always the latest request last. Keeps sliders from redoing everything on every step.
+@MainActor final class Throttle {
+    let gap: Double
+    private var last = -Double.infinity, next: (() -> Void)?
+    init(_ gap: Double) { self.gap = gap }
+    func run(_ work: @escaping () -> Void) {
+        if next != nil { next = work; return }
+        let wait = last + gap - ProcessInfo.processInfo.systemUptime
+        if wait <= 0 { last = ProcessInfo.processInfo.systemUptime; work(); return }
+        next = work
+        DispatchQueue.main.asyncAfter(deadline: .now() + wait) { self.flush() }
+    }
+    private func flush() { guard let w = next else { return }; next = nil; last = ProcessInfo.processInfo.systemUptime; w() }
+}

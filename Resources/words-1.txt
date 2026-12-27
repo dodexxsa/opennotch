@@ -1,0 +1,298 @@
+The whole notch|Todo el notch|Die ganze Notch|Toute l'encoche|მთელი ნოჩი
+Text|Texto|Text|Texte|ტექსტი
+Icons|Iconos|Symbole|Icônes|ხატულები
+Parts stop growing where they would no longer fit on your screen.|Las partes dejan de crecer cuando ya no caben en la pantalla.|Teile wachsen nur so weit, wie sie auf den Bildschirm passen.|Les éléments cessent de grandir quand ils ne tiennent plus à l'écran.|ნაწილები აღარ იზრდება, როცა ეკრანზე ვეღარ ეტევა.
+Closed notch|Notch cerrado|Geschlossene Notch|Encoche fermée|დახურული ნოჩი
+What is inside|Lo que hay dentro|Der Inhalt|Le contenu|შიგთავსი
+Height|Altura|Höhe|Hauteur|სიმაღლე
+Width|Anchura|Breite|Largeur|სიგანე
+Automatic|Automático|Automatisch|Automatique|ავტომატური
+Open notch|Notch abierto|Offene Notch|Encoche ouverte|გახსნილი ნოჩი
+Tabs at the top|Pestañas de arriba|Tabs oben|Onglets du haut|ზედა ჩანართები
+Home blocks|Bloques de inicio|Blöcke der Startseite|Blocs d'accueil|მთავარი გვერდის ბლოკები
+Pop-ups|Avisos|Einblendungen|Bulles|შეტყობინებები
+All of them|Todos|Alle|Toutes|ყველა
+While dragging|Al arrastrar|Beim Ziehen|Pendant un glissement|გადათრევისას
+Places to drop files|Zonas para soltar archivos|Ablageflächen für Dateien|Zones de dépôt|ფაილების ჩასაგდები ადგილები
+Window layouts|Diseños de ventanas|Fensteranordnungen|Dispositions de fenêtres|ფანჯრების განლაგება
+Lock screen|Pantalla bloqueada|Sperrbildschirm|Écran verrouillé|ჩაკეტილი ეკრანი
+Lyrics|Letra|Songtext|Paroles|სიმღერის ტექსტი
+Everything back to 100%|Todo al 100%|Alles zurück auf 100 %|Tout remettre à 100 %|ყველაფერი 100%-ზე
+Player shown|Reproductor|Player-Ansicht|Lecteur affiché|დამკვრელის ხედი
+Small|Pequeño|Klein|Petit|პატარა
+Big|Grande|Groß|Grand|დიდი
+Medium|Mediano|Mittel|Moyen|საშუალო
+Large|Grande|Groß|Grand|დიდი
+Try it full screen|Probar a pantalla completa|Im Vollbild ansehen|Essayer en plein écran|სრულ ეკრანზე ნახვა
+Drag a piece to move it. The pale clock, picture and password field belong to macOS and cannot be changed; the lowest part stays free for them.|Arrastra una pieza para moverla. El reloj pálido, la foto y el campo de contraseña son de macOS y no se pueden cambiar; la parte inferior queda libre para ellos.|Ziehe ein Element, um es zu verschieben. Die blasse Uhr, das Bild und das Passwortfeld gehören macOS und lassen sich nicht ändern; der unterste Bereich bleibt dafür frei.|Faites glisser un élément pour le déplacer. L'horloge pâle, la photo et le champ du mot de passe appartiennent à macOS et ne peuvent pas être modifiés ; le bas leur est réservé.|გადაათრიეთ ელემენტი მის გადასაადგილებლად. მკრთალი საათი, სურათი და პაროლის ველი macOS-ს ეკუთვნის და ვერ შეიცვლება; ქვედა ნაწილი მათთვის თავისუფალი რჩება.
+Pieces|Piezas|Elemente|Éléments|ელემენტები
+Size|Tamaño|Größe|Taille|ზომა
+Across|Horizontal|Waagerecht|Horizontale|ჰორიზონტალურად
+Down|Vertical|Senkrecht|Verticale|ვერტიკალურად
+Panel behind it|Panel detrás|Fläche dahinter|Panneau derrière|ფონი უკან
+Own text colour|Color de texto propio|Eigene Textfarbe|Couleur de texte propre|საკუთარი ტექსტის ფერი
+Own panel colour|Color de panel propio|Eigene Flächenfarbe|Couleur de panneau propre|საკუთარი ფონის ფერი
+If found, please call…|Si lo encuentras, llama al…|Falls gefunden, bitte anrufen: …|Si trouvé, merci d'appeler…|პოვნის შემთხვევაში დარეკეთ…
+Short version|Versión corta|Kurzfassung|Version courte|მოკლე ვერსია
+Starts as|Empieza como|Beginnt als|Commence en|საწყისი ხედი
+Lyrics size|Tamaño de la letra|Größe des Songtexts|Taille des paroles|სიმღერის ტექსტის ზომა
+Back to the original|Volver al original|Zurück zum Original|Revenir à l'original|საწყისზე დაბრუნება
+Show names of events, to-dos and files|Mostrar nombres de eventos, tareas y archivos|Namen von Terminen, Aufgaben und Dateien zeigen|Afficher les noms des événements, tâches et fichiers|მოვლენების, საქმეებისა და ფაილების სახელების ჩვენება
+Show the notch too|Mostrar también el notch|Auch die Notch zeigen|Afficher aussi l'encoche|ნოჩის ჩვენებაც
+Corners|Esquinas|Ecken|Coins|კუთხეები
+All pieces|Todas las piezas|Alle Elemente|Tous les éléments|ყველა ელემენტი
+Anyone near your Mac can read the lock screen, so names are hidden until you switch them on.|Cualquiera cerca de tu Mac puede leer la pantalla bloqueada, así que los nombres están ocultos hasta que los actives.|Jeder in der Nähe deines Mac kann den Sperrbildschirm lesen, deshalb sind Namen verborgen, bis du sie einschaltest.|Toute personne près de votre Mac peut lire l'écran verrouillé ; les noms restent donc masqués tant que vous ne les activez pas.|ჩაკეტილ ეკრანს თქვენს Mac-თან მყოფი ნებისმიერი წაიკითხავს, ამიტომ სახელები დამალულია, სანამ არ ჩართავთ.
+Look|Aspecto|Aussehen|Apparence|იერსახე
+A look of its own|Un aspecto propio|Eigenes Aussehen|Une apparence propre|საკუთარი იერსახე
+Start from|Partir de|Ausgehen von|Partir de|საწყისი ნიმუში
+Type|Tipo|Art|Type|ტიპი
+Colour|Color|Farbe|Couleur|ფერი
+Second colour|Segundo color|Zweite Farbe|Deuxième couleur|მეორე ფერი
+First colour|Primer color|Erste Farbe|Première couleur|პირველი ფერი
+Strength|Intensidad|Stärke|Intensité|სიმძლავრე
+Accent|Acento|Akzent|Accent|აქცენტი
+Letters|Letras|Schrift|Lettres|შრიფტი
+Border|Borde|Rand|Bordure|ჩარჩო
+Border colour|Color del borde|Randfarbe|Couleur de bordure|ჩარჩოს ფერი
+Glow|Brillo exterior|Leuchten|Halo|ნათება
+Shadow|Sombra|Schatten|Ombre|ჩრდილი
+Reset the lock screen|Restablecer la pantalla bloqueada|Sperrbildschirm zurücksetzen|Réinitialiser l'écran verrouillé|ჩაკეტილი ეკრანის საწყისზე დაბრუნება
+Edit|Editar|Bearbeiten|Modifier|შეცვლა
+Modes|Modos|Modi|Modes|რეჟიმები
+Sizes|Tamaños|Größen|Tailles|ზომები
+Pages and home|Páginas e inicio|Seiten und Startseite|Pages et accueil|გვერდები და მთავარი
+Music|Música|Musik|Musique|მუსიკა
+Alerts|Alertas|Hinweise|Alertes|გაფრთხილებები
+Tools|Herramientas|Werkzeuge|Outils|ხელსაწყოები
+Downloads|Descargas|Downloads|Téléchargements|ჩამოტვირთვები
+Window snapping|Encajar ventanas|Fenster andocken|Ancrage des fenêtres|ფანჯრების მიმაგრება
+Permissions|Permisos|Berechtigungen|Autorisations|ნებართვები
+General|General|Allgemein|Général|ზოგადი
+For the mode %@|Para el modo %@|Für den Modus %@|Pour le mode %@|რეჟიმისთვის: %@
+Add|Añadir|Hinzufügen|Ajouter|დამატება
+Any Steam game|Cualquier juego de Steam|Jedes Steam-Spiel|N'importe quel jeu Steam|Steam-ის ნებისმიერი თამაში
+Remove|Quitar|Entfernen|Retirer|წაშლა
+Add app…|Añadir app…|App hinzufügen…|Ajouter une app…|აპის დამატება…
+A mode holds its own look, pages, home, closed notch and pop-ups. Everything under Look, Closed notch, Pages and home, and Pop-ups changes the mode in use.|Un modo tiene su propio aspecto, páginas, inicio, notch cerrado y avisos. Todo lo que cambies en Aspecto, Notch cerrado, Páginas e inicio y Avisos afecta al modo en uso.|Ein Modus hat eigenes Aussehen, Seiten, Startseite, geschlossene Notch und Einblendungen. Alles unter Aussehen, Geschlossene Notch, Seiten und Startseite sowie Einblendungen ändert den aktiven Modus.|Un mode a sa propre apparence, ses pages, son accueil, son encoche fermée et ses bulles. Tout ce qui se trouve dans Apparence, Encoche fermée, Pages et accueil, et Bulles modifie le mode en cours.|რეჟიმს აქვს საკუთარი იერსახე, გვერდები, მთავარი, დახურული ნოჩი და შეტყობინებები. ამ განყოფილებებში ყველა ცვლილება მიმდინარე რეჟიმს ეხება.
+This mode|Este modo|Dieser Modus|Ce mode|ეს რეჟიმი
+Name|Nombre|Name|Nom|სახელი
+Icon|Icono|Symbol|Icône|ხატულა
+Hide song titles, event names, clipboard and notes|Ocultar canciones, eventos, portapapeles y notas|Songtitel, Termine, Zwischenablage und Notizen verbergen|Masquer titres, événements, presse-papiers et notes|სიმღერების, მოვლენების, ბუფერისა და შენიშვნების დამალვა
+Keep the Mac awake|Mantener el Mac despierto|Mac wach halten|Garder le Mac éveillé|Mac-ის ღვიძილში შენარჩუნება
+Copy this mode|Copiar este modo|Modus kopieren|Copier ce mode|რეჟიმის კოპირება
+%@ copy|%@ copia|%@ Kopie|%@ copie|%@ ასლი
+Reset this mode|Restablecer este modo|Modus zurücksetzen|Réinitialiser ce mode|რეჟიმის საწყისზე დაბრუნება
+Delete|Eliminar|Löschen|Supprimer|წაშლა
+Switch to it by itself|Activarlo automáticamente|Von selbst einschalten|S'activer tout seul|ავტომატური ჩართვა
+On|Activado|Ein|Activé|ჩართულია
+Off|Desactivado|Aus|Désactivé|გამორთულია
+While one of these is in front|Mientras una de estas está delante|Solange eine davon vorn ist|Quand l'une d'elles est au premier plan|როცა ერთ-ერთი წინა პლანზეა
+At certain times|A ciertas horas|Zu bestimmten Zeiten|À certaines heures|გარკვეულ დროს
+From|Desde|Von|De|-დან
+To|Hasta|Bis|À|-მდე
+Days|Días|Tage|Jours|დღეები
+On this Wi-Fi network|En esta red Wi-Fi|In diesem WLAN|Sur ce réseau Wi-Fi|ამ Wi-Fi ქსელში
+Network name|Nombre de la red|Netzwerkname|Nom du réseau|ქსელის სახელი
+Power|Corriente|Strom|Alimentation|კვება
+Does not matter|Da igual|Egal|Peu importe|მნიშვნელობა არ აქვს
+Plugged in|Enchufado|Am Strom|Branché|შეერთებულია
+On battery|Con batería|Im Batteriebetrieb|Sur batterie|ბატარეაზე
+Pick one to start from, then change any detail below. The notch changes while you do it.|Elige uno como base y cambia cualquier detalle abajo. El notch cambia mientras lo haces.|Wähle einen Ausgangspunkt und ändere unten jedes Detail. Die Notch ändert sich dabei mit.|Choisissez une base, puis modifiez chaque détail ci-dessous. L'encoche change en direct.|აირჩიეთ საწყისი და ქვემოთ ნებისმიერი დეტალი შეცვალეთ. ნოჩი მაშინვე იცვლება.
+Background|Fondo|Hintergrund|Fond|ფონი
+Text and colours|Texto y colores|Text und Farben|Texte et couleurs|ტექსტი და ფერები
+Shape|Forma|Form|Forme|ფორმა
+Form|Contorno|Umriss|Contour|მოხაზულობა
+Movement|Movimiento|Bewegung|Mouvement|მოძრაობა
+Animation|Animación|Animation|Animation|ანიმაცია
+Opens|Se abre|Öffnet sich|S'ouvre|იხსნება
+When the pointer touches it|Al tocarlo con el puntero|Wenn der Zeiger sie berührt|Quand le pointeur la touche|მაჩვენებლის შეხებისას
+When clicked|Al hacer clic|Beim Klicken|Au clic|დაწკაპუნებისას
+Wait before opening|Espera antes de abrir|Wartezeit vor dem Öffnen|Délai avant l'ouverture|გახსნამდე ლოდინი
+Wait before closing|Espera antes de cerrar|Wartezeit vor dem Schließen|Délai avant la fermeture|დახურვამდე ლოდინი
+Back to the original “%@”|Volver al «%@» original|Zurück zum Original „%@“|Revenir au « %@ » d'origine|საწყის „%@“-ზე დაბრუნება
+This is what you see before you open the notch.|Esto es lo que ves antes de abrir el notch.|Das siehst du, bevor du die Notch öffnest.|C'est ce que vous voyez avant d'ouvrir l'encoche.|ამას ხედავთ ნოჩის გახსნამდე.
+Left side|Lado izquierdo|Linke Seite|Côté gauche|მარცხენა მხარე
+Right side|Lado derecho|Rechte Seite|Côté droit|მარჯვენა მხარე
+Width fits the content|El ancho se ajusta al contenido|Breite passt sich dem Inhalt an|Largeur adaptée au contenu|სიგანე შიგთავსს ერგება
+Shows|Muestra|Zeigt|Affiche|აჩვენებს
+The first one in the list that has something to show wins. Drag to change the order.|Gana el primero de la lista que tenga algo que mostrar. Arrastra para cambiar el orden.|Es erscheint der erste Eintrag, der etwas zu zeigen hat. Zum Umordnen ziehen.|Le premier de la liste qui a quelque chose à montrer l'emporte. Faites glisser pour réordonner.|ჩნდება სიის პირველი ელემენტი, რომელსაც რაიმე აქვს საჩვენებელი. თანმიმდევრობის შესაცვლელად გადაათრიეთ.
+While it has nothing to show, the automatic order fills in, so the notch is never blank.|Cuando no tiene nada que mostrar, se usa el orden automático, así el notch nunca está vacío.|Hat es nichts zu zeigen, springt die automatische Reihenfolge ein, damit die Notch nie leer ist.|Quand il n'a rien à montrer, l'ordre automatique prend le relais : l'encoche n'est jamais vide.|თუ საჩვენებელი არაფერია, ავტომატური თანმიმდევრობა ჩაანაცვლებს, ამიტომ ნოჩი ცარიელი არასდროს არის.
+Switched off|Desactivado|Ausgeschaltet|Désactivé|გამორთულია
+Home page|Página de inicio|Startseite|Page d'accueil|მთავარი გვერდი
+Add a second row|Añadir una segunda fila|Zweite Reihe hinzufügen|Ajouter une deuxième rangée|მეორე რიგის დამატება
+Show it|Mostrarlo|Zeigen|Afficher|ჩვენება
+Pages|Páginas|Seiten|Pages|გვერდები
+Drag to change the order.|Arrastra para cambiar el orden.|Zum Umordnen ziehen.|Faites glisser pour réordonner.|თანმიმდევრობის შესაცვლელად გადაათრიეთ.
+Add a block|Añadir un bloque|Block hinzufügen|Ajouter un bloc|ბლოკის დამატება
+Zoom|Zoom|Zoom|Zoom|მასშტაბი
+Move left|Mover a la izquierda|Nach links|Déplacer à gauche|მარცხნივ
+Move right|Mover a la derecha|Nach rechts|Déplacer à droite|მარჯვნივ
+One style for all of them|Un estilo para todos|Ein Stil für alle|Un style pour toutes|ერთი სტილი ყველასთვის
+All on|Activar todos|Alle ein|Tout activer|ყველას ჩართვა
+All off|Desactivar todos|Alle aus|Tout désactiver|ყველას გამორთვა
+Or one by one|O uno por uno|Oder einzeln|Ou une par une|ან სათითაოდ
+Pop-up|Aviso|Einblendung|Bulle|შეტყობინება
+Own colour|Color propio|Eigene Farbe|Couleur propre|საკუთარი ფერი
+Stays for|Dura|Bleibt|Reste|ხანგრძლივობა
+Usual|Normal|Normal|Normal|ჩვეულებრივი
+Sound|Sonido|Ton|Son|ხმა
+Preview|Vista previa|Vorschau|Aperçu|ნახვა
+Prefer|Preferir|Bevorzugen|Préférer|უპირატესობა
+Whatever started last|Lo último que empezó|Was zuletzt startete|Le dernier démarré|რაც ბოლოს ჩაირთო
+Jellyfin address|Dirección de Jellyfin|Jellyfin-Adresse|Adresse Jellyfin|Jellyfin-ის მისამართი
+Jellyfin API key|Clave API de Jellyfin|Jellyfin-API-Schlüssel|Clé API Jellyfin|Jellyfin-ის API გასაღები
+From Dashboard, API keys|En Panel, Claves API|Im Dashboard unter API-Schlüssel|Dans Tableau de bord, Clés API|Dashboard, API keys განყოფილებიდან
+Saved in the Keychain|Guardada en el Llavero|Im Schlüsselbund gesichert|Enregistrée dans le Trousseau|შენახულია Keychain-ში
+Save and test|Guardar y probar|Sichern und testen|Enregistrer et tester|შენახვა და შემოწმება
+Checking…|Comprobando…|Wird geprüft…|Vérification…|მოწმდება…
+It works|Funciona|Es funktioniert|Ça marche|მუშაობს
+Forget the key|Olvidar la clave|Schlüssel vergessen|Oublier la clé|გასაღების დავიწყება
+Players|Reproductores|Player|Lecteurs|დამკვრელები
+What runs|Qué funciona|Was läuft|Ce qui tourne|რა მუშაობს
+Off means off: nothing of it runs in the background. How each pop-up looks is set under Pop-ups. The Mac keeps its own green and orange dots, and it does not tell apps when another app uses your location.|Desactivado es desactivado: nada funciona en segundo plano. El aspecto de cada aviso se elige en Avisos. El Mac conserva sus puntos verde y naranja, y no dice a las apps cuándo otra usa tu ubicación.|Aus heißt aus: Nichts davon läuft im Hintergrund. Das Aussehen der Einblendungen stellst du unter Einblendungen ein. Der Mac behält seine grünen und orangen Punkte und verrät Apps nicht, wenn eine andere App deinen Standort nutzt.|Désactivé veut dire désactivé : rien ne tourne en arrière-plan. L'aspect des bulles se règle dans Bulles. Le Mac garde ses points vert et orange et n'indique pas aux apps quand une autre utilise votre position.|გამორთული ნამდვილად გამორთულია: ფონში არაფერი მუშაობს. შეტყობინებების იერსახე ცალკე იცვლება. Mac საკუთარ მწვანე და ნარინჯისფერ წერტილებს ინარჩუნებს და აპებს არ ატყობინებს, როცა სხვა აპი თქვენს მდებარეობას იყენებს.
+Battery|Batería|Batterie|Batterie|ბატარეა
+Warn at these percentages|Avisar en estos porcentajes|Bei diesen Prozentwerten warnen|Alerter à ces pourcentages|გაფრთხილება ამ პროცენტებზე
+Meetings and rain|Reuniones y lluvia|Meetings und Regen|Réunions et pluie|შეხვედრები და წვიმა
+%@ minutes before a meeting|%@ minutos antes de una reunión|%@ Minuten vor einem Meeting|%@ minutes avant une réunion|შეხვედრამდე %@ წუთით ადრე
+%@ minutes before rain|%@ minutos antes de la lluvia|%@ Minuten vor Regen|%@ minutes avant la pluie|წვიმამდე %@ წუთით ადრე
+Focus sessions|Sesiones de concentración|Fokus-Sitzungen|Sessions de concentration|ფოკუსის სესიები
+Work: %@ min|Trabajo: %@ min|Arbeit: %@ Min.|Travail : %@ min|მუშაობა: %@ წთ
+Break: %@ min|Descanso: %@ min|Pause: %@ Min.|Pause : %@ min|შესვენება: %@ წთ
+Long break: %@ min|Descanso largo: %@ min|Lange Pause: %@ Min.|Longue pause : %@ min|გრძელი შესვენება: %@ წთ
+Rounds: %@|Rondas: %@|Runden: %@|Tours : %@|რაუნდები: %@
+Notes|Notas|Notizen|Notes|შენიშვნები
+Obsidian vault|Bóveda de Obsidian|Obsidian-Vault|Coffre Obsidian|Obsidian-ის საცავი
+None found|No se encontró ninguna|Keiner gefunden|Aucun trouvé|ვერ მოიძებნა
+The last one used|La última usada|Der zuletzt benutzte|Le dernier utilisé|ბოლოს გამოყენებული
+To-dos|Tareas|Aufgaben|Tâches|საქმეები
+New ones go to|Las nuevas van a|Neue kommen in|Les nouvelles vont dans|ახლები ემატება
+The usual list|La lista habitual|Die Standardliste|La liste habituelle|ჩვეულებრივ სიას
+Clipboard|Portapapeles|Zwischenablage|Presse-papiers|ბუფერი
+Keeps %@ things|Guarda %@ elementos|Behält %@ Einträge|Garde %@ éléments|ინახავს %@ ელემენტს
+Never copies from|Nunca copia de|Kopiert nie aus|Ne copie jamais depuis|არასდროს აკოპირებს აქედან
+Keep awake|Mantener despierto|Wach halten|Garder éveillé|ღვიძილის შენარჩუნება
+Keep the screen on too|Mantener también la pantalla encendida|Auch den Bildschirm anlassen|Garder aussi l'écran allumé|ეკრანიც ჩართული დარჩეს
+Recording and mirror|Grabación y espejo|Aufnahme und Spiegel|Enregistrement et miroir|ჩაწერა და სარკე
+Record the microphone|Grabar el micrófono|Mikrofon aufnehmen|Enregistrer le micro|მიკროფონის ჩაწერა
+Mirror the picture|Reflejar la imagen|Bild spiegeln|Inverser l'image|სურათის არეკვლა
+Quality|Calidad|Qualität|Qualité|ხარისხი
+Put on the shelf|Poner en el estante|Auf die Ablage legen|Mettre sur l'étagère|თაროზე დადება
+File converter|Conversor de archivos|Dateikonverter|Convertisseur de fichiers|ფაილების გადამყვანი
+With the free tool ffmpeg installed, it can also make MP3, OGG, WEBM, MKV and AVI.|Con la herramienta gratuita ffmpeg instalada también crea MP3, OGG, WEBM, MKV y AVI.|Mit dem kostenlosen Werkzeug ffmpeg erzeugt er auch MP3, OGG, WEBM, MKV und AVI.|Avec l'outil gratuit ffmpeg, il crée aussi des MP3, OGG, WEBM, MKV et AVI.|უფასო ffmpeg-ის დაყენების შემდეგ შეუძლია MP3, OGG, WEBM, MKV და AVI-ც შექმნას.
+Apps|Apps|Apps|Apps|აპები
+Read the progress bar of|Leer la barra de progreso de|Fortschrittsbalken lesen von|Lire la barre de progression de|პროგრესის ზოლის წაკითხვა
+Works for apps that show an ordinary progress bar in their window. Some draw their own, and those cannot be read. Needs Accessibility.|Funciona con apps que muestran una barra de progreso normal. Algunas dibujan la suya y no se puede leer. Requiere Accesibilidad.|Klappt bei Apps mit normalem Fortschrittsbalken im Fenster. Selbst gezeichnete lassen sich nicht lesen. Braucht Bedienungshilfen.|Fonctionne avec les apps qui affichent une barre de progression ordinaire. Celles qui dessinent la leur ne peuvent pas être lues. Nécessite Accessibilité.|მუშაობს აპებთან, რომლებიც ჩვეულებრივ პროგრესის ზოლს აჩვენებენ. ზოგი საკუთარს ხატავს და მისი წაკითხვა შეუძლებელია. საჭიროა Accessibility.
+Offer other windows for the free places|Ofrecer otras ventanas para los huecos|Andere Fenster für freie Plätze anbieten|Proposer d'autres fenêtres pour les places libres|თავისუფალ ადგილებზე სხვა ფანჯრების შეთავაზება
+Use the keyboard|Usar el teclado|Tastatur benutzen|Utiliser le clavier|კლავიატურის გამოყენება
+Drag a window to the notch and drop it on a layout. Needs Accessibility.|Arrastra una ventana al notch y suéltala en un diseño. Requiere Accesibilidad.|Ziehe ein Fenster zur Notch und lege es auf einer Anordnung ab. Braucht Bedienungshilfen.|Faites glisser une fenêtre vers l'encoche et déposez-la sur une disposition. Nécessite Accessibilité.|გადაათრიეთ ფანჯარა ნოჩისკენ და განლაგებაზე ჩააგდეთ. საჭიროა Accessibility.
+Keys|Teclas|Tasten|Touches|კლავიშები
+Press the keys…|Pulsa las teclas…|Tasten drücken…|Appuyez sur les touches…|დააჭირეთ კლავიშებს…
+Wears|Lleva|Trägt|Porte|ახურავს
+none|nada|nichts|rien|არაფერი
+cap|gorra|Kappe|casquette|კეპი
+crown|corona|Krone|couronne|გვირგვინი
+beanie|gorro|Mütze|bonnet|ქუდი
+bow|lazo|Schleife|nœud|ბაფთა
+glasses|gafas|Brille|lunettes|სათვალე
+headphones|auriculares|Kopfhörer|casque|ყურსასმენები
+Moves|Se mueve|Bewegt sich|Bouge|მოძრაობს
+Put it on the home page under Pages and home, or in the closed notch.|Ponlo en la página de inicio desde Páginas e inicio, o en el notch cerrado.|Setze ihn unter Seiten und Startseite auf die Startseite oder in die geschlossene Notch.|Placez-le sur l'accueil dans Pages et accueil, ou dans l'encoche fermée.|დაამატეთ მთავარ გვერდზე ან დახურულ ნოჩში.
+Allowed|Permitido|Erlaubt|Autorisé|ნებადართულია
+Not allowed|No permitido|Nicht erlaubt|Non autorisé|აკრძალულია
+Open Settings|Abrir Ajustes|Einstellungen öffnen|Ouvrir les réglages|პარამეტრების გახსნა
+Allow…|Permitir…|Erlauben…|Autoriser…|ნების დართვა…
+Each one is optional. This list follows System Settings while it is open.|Todos son opcionales. Esta lista sigue los Ajustes del Sistema mientras está abierta.|Alles ist freiwillig. Die Liste folgt den Systemeinstellungen, solange sie offen ist.|Tout est facultatif. Cette liste suit les Réglages Système tant qu'elle est ouverte.|არცერთი არ არის სავალდებულო. სია სისტემის პარამეტრებს მიჰყვება, სანამ ღიაა.
+This is not an opennotch settings file|Este no es un archivo de ajustes de opennotch|Das ist keine opennotch-Einstellungsdatei|Ce n'est pas un fichier de réglages opennotch|ეს opennotch-ის პარამეტრების ფაილი არ არის
+Nothing was changed.|No se ha cambiado nada.|Es wurde nichts geändert.|Rien n'a été modifié.|არაფერი შეცვლილა.
+Use these settings?|¿Usar estos ajustes?|Diese Einstellungen verwenden?|Utiliser ces réglages ?|გამოვიყენოთ ეს პარამეტრები?
+Modes: %@. Your looks, layout, pop-ups and tool settings are replaced. Notes, clipboard, sign-ins and files stay as they are. You can undo this in Settings, General.|Modos: %@. Se sustituyen tus aspectos, diseño, avisos y ajustes de herramientas. Notas, portapapeles, inicios de sesión y archivos no cambian. Puedes deshacerlo en Ajustes, General.|Modi: %@. Aussehen, Layout, Einblendungen und Werkzeug-Einstellungen werden ersetzt. Notizen, Zwischenablage, Anmeldungen und Dateien bleiben. Rückgängig unter Einstellungen, Allgemein.|Modes : %@. Vos apparences, dispositions, bulles et réglages d'outils sont remplacés. Notes, presse-papiers, connexions et fichiers restent tels quels. Annulable dans Réglages, Général.|რეჟიმები: %@. იერსახე, განლაგება, შეტყობინებები და ხელსაწყოების პარამეტრები შეიცვლება. შენიშვნები, ბუფერი, ანგარიშები და ფაილები უცვლელი დარჩება. გაუქმება შეგიძლიათ პარამეტრებში, ზოგადში.
+Use them|Usarlos|Verwenden|Les utiliser|გამოყენება
+Cancel|Cancelar|Abbrechen|Annuler|გაუქმება
+Language|Idioma|Sprache|Langue|ენა
+Same as the Mac|El mismo que el Mac|Wie der Mac|Comme le Mac|როგორც Mac-ზე
+opennotch starts again to change the language|opennotch se reinicia para cambiar el idioma|opennotch startet neu, um die Sprache zu wechseln|opennotch redémarre pour changer de langue|ენის შესაცვლელად opennotch თავიდან ჩაირთვება
+Restart now|Reiniciar ahora|Jetzt neu starten|Redémarrer maintenant|ახლავე გადატვირთვა
+Open at login|Abrir al iniciar sesión|Beim Anmelden öffnen|Ouvrir à la connexion|შესვლისას გახსნა
+Screens|Pantallas|Bildschirme|Écrans|ეკრანები
+Show the notch on|Mostrar el notch en|Notch zeigen auf|Afficher l'encoche sur|ნოჩის ჩვენება
+Also over full screen apps|También sobre apps a pantalla completa|Auch über Vollbild-Apps|Aussi par-dessus les apps en plein écran|სრულეკრანიან აპებზეც
+Shortcuts|Atajos|Kurzbefehle|Raccourcis|მალსახმობები
+Use shortcuts|Usar atajos|Kurzbefehle benutzen|Utiliser les raccourcis|მალსახმობების გამოყენება
+Export settings…|Exportar ajustes…|Einstellungen exportieren…|Exporter les réglages…|პარამეტრების ექსპორტი…
+Import settings…|Importar ajustes…|Einstellungen importieren…|Importer des réglages…|პარამეტრების იმპორტი…
+Undo the import|Deshacer la importación|Import rückgängig machen|Annuler l'importation|იმპორტის გაუქმება
+Share your settings|Comparte tus ajustes|Einstellungen teilen|Partager vos réglages|პარამეტრების გაზიარება
+The file holds looks, layout, pop-ups, modes and tools. It never holds notes, clipboard, sign-ins, keys or folders.|El archivo contiene aspectos, diseño, avisos, modos y herramientas. Nunca contiene notas, portapapeles, inicios de sesión, claves ni carpetas.|Die Datei enthält Aussehen, Layout, Einblendungen, Modi und Werkzeuge. Nie enthält sie Notizen, Zwischenablage, Anmeldungen, Schlüssel oder Ordner.|Le fichier contient apparences, dispositions, bulles, modes et outils. Jamais de notes, presse-papiers, connexions, clés ou dossiers.|ფაილი შეიცავს იერსახეს, განლაგებას, შეტყობინებებს, რეჟიმებსა და ხელსაწყოებს. არასდროს შეიცავს შენიშვნებს, ბუფერს, ანგარიშებს, გასაღებებსა და საქაღალდეებს.
+Run setup again|Repetir la configuración|Einrichtung erneut starten|Relancer la configuration|გამართვის თავიდან გაშვება
+Reset everything?|¿Restablecer todo?|Alles zurücksetzen?|Tout réinitialiser ?|ყველაფერი საწყისზე დაბრუნდეს?
+Reset|Restablecer|Zurücksetzen|Réinitialiser|საწყისზე დაბრუნება
+Reset all settings…|Restablecer todos los ajustes…|Alle Einstellungen zurücksetzen…|Réinitialiser tous les réglages…|ყველა პარამეტრის საწყისზე დაბრუნება…
+Quit opennotch|Salir de opennotch|opennotch beenden|Quitter opennotch|opennotch-ის დახურვა
+Free and open source. Weather from Open-Meteo, lyrics from LRCLIB, rates from Coinbase and ExchangeRate-API.|Gratis y de código abierto. Tiempo de Open-Meteo, letras de LRCLIB, cambios de Coinbase y ExchangeRate-API.|Kostenlos und quelloffen. Wetter von Open-Meteo, Songtexte von LRCLIB, Kurse von Coinbase und ExchangeRate-API.|Gratuit et open source. Météo par Open-Meteo, paroles par LRCLIB, taux par Coinbase et ExchangeRate-API.|უფასო და ღია კოდით. ამინდი: Open-Meteo, სიმღერის ტექსტები: LRCLIB, კურსები: Coinbase და ExchangeRate-API.
+Welcome to opennotch|Bienvenido a opennotch|Willkommen bei opennotch|Bienvenue dans opennotch|კეთილი იყოს თქვენი მობრძანება opennotch-ში
+Pick a look|Elige un aspecto|Wähle ein Aussehen|Choisissez une apparence|აირჩიეთ იერსახე
+Pick your pages|Elige tus páginas|Wähle deine Seiten|Choisissez vos pages|აირჩიეთ გვერდები
+Pick a pop-up style|Elige un estilo de aviso|Wähle einen Einblendungsstil|Choisissez un style de bulle|აირჩიეთ შეტყობინების სტილი
+What it may use|Qué puede usar|Was es nutzen darf|Ce qu'il peut utiliser|რისი გამოყენება შეუძლია
+Where do you listen?|¿Dónde escuchas música?|Wo hörst du Musik?|Où écoutez-vous ?|სად უსმენთ?
+Modes and Notchi|Modos y Notchi|Modi und Notchi|Modes et Notchi|რეჟიმები და Notchi
+All set|Todo listo|Alles fertig|Tout est prêt|ყველაფერი მზადაა
+The top of your screen, made useful. This takes about two minutes and you can skip any step.|La parte superior de tu pantalla, por fin útil. Tarda unos dos minutos y puedes saltar cualquier paso.|Der obere Bildschirmrand, endlich nützlich. Das dauert etwa zwei Minuten, und jeder Schritt lässt sich überspringen.|Le haut de votre écran, enfin utile. Cela prend environ deux minutes et chaque étape peut être passée.|ეკრანის ზედა ნაწილი, ბოლოს და ბოლოს სასარგებლო. დაახლოებით ორი წუთი დასჭირდება და ნებისმიერი ნაბიჯის გამოტოვება შეგიძლიათ.
+The real notch changes while you choose. Every detail can be changed later.|El notch real cambia mientras eliges. Todo se puede cambiar después.|Die echte Notch ändert sich beim Auswählen. Jedes Detail lässt sich später ändern.|La vraie encoche change pendant que vous choisissez. Tout peut être modifié plus tard.|არჩევისას ნამდვილი ნოჩი იცვლება. ყველა დეტალის შეცვლა მოგვიანებითაც შეიძლება.
+Switch off what you don't need and drag to change the order.|Desactiva lo que no necesites y arrastra para cambiar el orden.|Schalte aus, was du nicht brauchst, und ziehe zum Umordnen.|Désactivez l'inutile et faites glisser pour réordonner.|გამორთეთ, რაც არ გჭირდებათ, და გადაათრიეთ თანმიმდევრობის შესაცვლელად.
+For volume, brightness, battery and everything else. Click one to see it at the top of the screen.|Para volumen, brillo, batería y todo lo demás. Haz clic en uno para verlo arriba en la pantalla.|Für Lautstärke, Helligkeit, Batterie und alles andere. Klicke einen an, um ihn oben am Bildschirm zu sehen.|Pour le volume, la luminosité, la batterie et le reste. Cliquez pour le voir en haut de l'écran.|ხმისთვის, სიკაშკაშისთვის, ბატარეისთვის და ყველაფრისთვის. დააწკაპუნეთ და ეკრანის თავში ნახავთ.
+macOS asks for each of these. Nothing here is required, and what you skip simply stays off.|macOS preguntará por cada uno. Nada es obligatorio y lo que saltes queda desactivado.|macOS fragt bei jedem einzeln. Nichts davon ist nötig, Übersprungenes bleibt einfach aus.|macOS demande pour chacun. Rien n'est obligatoire ; ce que vous passez reste désactivé.|macOS თითოეულზე გკითხავთ. არცერთი არ არის სავალდებულო; გამოტოვებული გამორთული დარჩება.
+Switch off the ones you don't use.|Desactiva los que no uses.|Schalte aus, was du nicht benutzt.|Désactivez ceux que vous n'utilisez pas.|გამორთეთ, რასაც არ იყენებთ.
+See what Claude is doing, get told when it finishes, and see how much of your plan is used.|Mira qué hace Claude, entérate cuando termina y cuánto de tu plan has usado.|Sieh, was Claude tut, erfahre, wenn es fertig ist, und wie viel deines Plans verbraucht ist.|Voyez ce que fait Claude, soyez prévenu quand il a fini et suivez l'usage de votre forfait.|ნახეთ, რას აკეთებს Claude, გაიგეთ, როცა დაასრულებს, და რამდენია თქვენი გეგმიდან დახარჯული.
+Start with one mode. It can switch by itself later, for example to Gaming when a game starts.|Empieza con un modo. Luego puede cambiar solo, por ejemplo a Juegos al abrir un juego.|Beginne mit einem Modus. Später wechselt er von selbst, etwa zu Spielen, wenn ein Spiel startet.|Commencez par un mode. Il pourra changer seul, par exemple vers Jeu au lancement d'un jeu.|დაიწყეთ ერთი რეჟიმით. მოგვიანებით თავად შეიცვლება, მაგალითად თამაშის ჩართვისას.
+Move the pointer to the top centre of the screen to open the notch.|Lleva el puntero al centro superior de la pantalla para abrir el notch.|Bewege den Zeiger oben in die Bildschirmmitte, um die Notch zu öffnen.|Placez le pointeur en haut au centre de l'écran pour ouvrir l'encoche.|ნოჩის გასახსნელად მაჩვენებელი ეკრანის ზედა შუა ნაწილში მიიტანეთ.
+Back|Atrás|Zurück|Retour|უკან
+Step %@ of %@|Paso %@ de %@|Schritt %@ von %@|Étape %@ sur %@|ნაბიჯი %@, სულ %@
+Skip|Saltar|Überspringen|Passer|გამოტოვება
+Start using it|Empezar a usarlo|Loslegen|Commencer|გამოყენების დაწყება
+Set it up|Configurar|Einrichten|Configurer|გამართვა
+Continue|Continuar|Weiter|Continuer|გაგრძელება
+Have a settings file?|¿Tienes un archivo de ajustes?|Hast du eine Einstellungsdatei?|Vous avez un fichier de réglages ?|გაქვთ პარამეტრების ფაილი?
+See another one:|Ver otro:|Andere ansehen:|Voir une autre :|სხვის ნახვა:
+Its name|Su nombre|Sein Name|Son nom|მისი სახელი
+Claude Code is not installed on this Mac. You can skip this.|Claude Code no está instalado en este Mac. Puedes saltar esto.|Claude Code ist auf diesem Mac nicht installiert. Du kannst das überspringen.|Claude Code n'est pas installé sur ce Mac. Vous pouvez passer.|Claude Code ამ Mac-ზე არ არის დაყენებული. შეგიძლიათ გამოტოვოთ.
+Signed in. Your limits show on the Claude page.|Sesión iniciada. Tus límites aparecen en la página de Claude.|Angemeldet. Deine Limits stehen auf der Claude-Seite.|Connecté. Vos limites s'affichent sur la page Claude.|შესული ხართ. ლიმიტები Claude-ის გვერდზე ჩანს.
+Following sessions works already. To see your limits, sign in once. This opens Claude's own sign-in in Terminal; opennotch never sees it.|Seguir las sesiones ya funciona. Para ver tus límites, inicia sesión una vez. Se abre el inicio de sesión de Claude en Terminal; opennotch nunca lo ve.|Sitzungen verfolgen klappt schon. Für deine Limits melde dich einmal an. Das öffnet Claudes eigene Anmeldung im Terminal; opennotch sieht sie nie.|Le suivi des sessions marche déjà. Pour voir vos limites, connectez-vous une fois. Cela ouvre la connexion de Claude dans Terminal ; opennotch ne la voit jamais.|სესიების თვალყური უკვე მუშაობს. ლიმიტების სანახავად ერთხელ შედით. გაიხსნება Claude-ის საკუთარი შესვლა Terminal-ში; opennotch მას ვერ ხედავს.
+Sign in…|Iniciar sesión…|Anmelden…|Se connecter…|შესვლა…
+Check again|Comprobar de nuevo|Erneut prüfen|Vérifier à nouveau|თავიდან შემოწმება
+On: %@|Activado: %@|An: %@|Activé : %@|ჩართულია: %@
+Skipped: %@|Omitido: %@|Übersprungen: %@|Passé : %@|გამოტოვებულია: %@
+Settings: open the notch and click the gear|Ajustes: abre el notch y pulsa el engranaje|Einstellungen: Notch öffnen und aufs Zahnrad klicken|Réglages : ouvrez l'encoche et cliquez sur l'engrenage|პარამეტრები: გახსენით ნოჩი და დააჭირეთ კბილანას
+Smoked glass|Cristal ahumado|Rauchglas|Verre fumé|შებოლილი მინა
+Clear glass|Cristal claro|Klares Glas|Verre clair|გამჭვირვალე მინა
+Solid|Sólido|Deckend|Uni|ერთფეროვანი
+Gradient|Degradado|Verlauf|Dégradé|გრადიენტი
+Curved into the edge|Curvado hacia el borde|In den Rand geschwungen|Courbée vers le bord|კიდეში შერწყმული
+Straight|Recto|Gerade|Droite|სწორი
+Floating island|Isla flotante|Schwebende Insel|Île flottante|მოტივტივე კუნძული
+Standard|Estándar|Standard|Standard|სტანდარტული
+Rounded|Redondeada|Rund|Arrondie|მომრგვალებული
+Typewriter|Máquina de escribir|Schreibmaschine|Machine à écrire|საბეჭდი მანქანა
+Serif|Con serifa|Serifen|Avec empattements|სერიფიანი
+None|Ninguna|Keine|Aucune|არცერთი
+Calm|Tranquila|Ruhig|Calme|მშვიდი
+Normal|Normal|Normal|Normale|ჩვეულებრივი
+Bouncy|Con rebote|Federnd|Rebondie|ხტუნია
+Liquid Glass|Cristal líquido|Flüssiges Glas|Verre liquide|თხევადი მინა
+Clear Glass|Cristal claro|Klares Glas|Verre clair|გამჭვირვალე მინა
+Black|Negro|Schwarz|Noir|შავი
+Island|Isla|Insel|Île|კუნძული
+Paper|Papel|Papier|Papier|ქაღალდი
+Aurora|Aurora|Polarlicht|Aurore|ავრორა
+Terminal|Terminal|Terminal|Terminal|ტერმინალი
+Neon|Neón|Neon|Néon|ნეონი
+Midnight|Medianoche|Mitternacht|Minuit|შუაღამე
+Candy|Caramelo|Bonbon|Bonbon|კანფეტი
+Ticks|Marcas|Striche|Graduations|დანაყოფები
+Bar|Barra|Balken|Barre|ზოლი
+Ring|Anillo|Ring|Anneau|რგოლი
+Blocks|Bloques|Blöcke|Blocs|ბლოკები
+Big number|Número grande|Große Zahl|Grand nombre|დიდი რიცხვი
+Slim line|Línea fina|Feine Linie|Ligne fine|წვრილი ხაზი
+Pill|Píldora|Pille|Pilule|კაფსულა
+Wave|Onda|Welle|Onde|ტალღა
